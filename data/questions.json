@@ -1,0 +1,8002 @@
+[
+  {
+    "id": "q001",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-tokeidai",
+    "question": "札幌市時計台がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "宮城県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "札幌市時計台は、旧札幌農学校の演武場として建てられた洋風建築で、北海道札幌市にあります。"
+  },
+  {
+    "id": "q002",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-goryokaku",
+    "question": "五稜郭がある都市はどこでしょう？",
+    "choices": [
+      "函館市",
+      "札幌市",
+      "小樽市",
+      "旭川市"
+    ],
+    "answer": 0,
+    "explanation": "五稜郭は函館市にある星形の城郭で、幕末の箱館戦争の舞台としても知られます。"
+  },
+  {
+    "id": "q003",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-shiroi-koibito",
+    "question": "白い恋人はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "新潟県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "白い恋人は、ラング・ド・シャでホワイトチョコレートを挟んだ北海道の銘菓です。"
+  },
+  {
+    "id": "q004",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-shiretoko",
+    "question": "世界自然遺産「知床」がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "秋田県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "知床は北海道東部の半島で、2005年に世界自然遺産に登録されました。"
+  },
+  {
+    "id": "q005",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-otaru-canal",
+    "question": "小樽運河がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "新潟県",
+      "富山県",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "小樽運河は北海道小樽市にあり、石造倉庫が並ぶ港町の景観で知られます。"
+  },
+  {
+    "id": "q006",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-hakodate-yama",
+    "question": "夜景で知られる函館山がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "宮城県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "函館山は北海道函館市にあり、山頂から市街と港を見下ろす夜景が有名です。"
+  },
+  {
+    "id": "q007",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-ishikari-nabe",
+    "question": "石狩鍋はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "北海道",
+      "秋田県",
+      "山形県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "石狩鍋は、鮭と野菜を味噌仕立てで煮込む北海道石狩地方の郷土料理です。"
+  },
+  {
+    "id": "q008",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-mashu",
+    "question": "摩周湖がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "秋田県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "摩周湖は北海道東部のカルデラ湖で、高い透明度で知られます。"
+  },
+  {
+    "id": "q009",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-jingisukan",
+    "question": "ジンギスカンが郷土料理として広く親しまれている都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "岩手県",
+      "福島県",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "ジンギスカンは羊肉を野菜とともに焼く料理で、北海道の郷土料理として定着しています。"
+  },
+  {
+    "id": "q010",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-kushiro-shitsugen",
+    "question": "釧路湿原がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "秋田県",
+      "宮城県"
+    ],
+    "answer": 0,
+    "explanation": "釧路湿原は北海道東部に広がる日本最大の湿原で、タンチョウの生息地としても知られます。"
+  },
+  {
+    "id": "q011",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-chanchan",
+    "question": "ちゃんちゃん焼きはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "岩手県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "ちゃんちゃん焼きは、鮭と野菜を鉄板で味噌だれとともに焼く北海道の郷土料理です。"
+  },
+  {
+    "id": "q012",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "青森県",
+    "factKey": "aomori-hirosaki-castle",
+    "question": "弘前城がある都道府県はどこでしょう？",
+    "choices": [
+      "青森県",
+      "岩手県",
+      "秋田県",
+      "宮城県"
+    ],
+    "answer": 0,
+    "explanation": "弘前城は青森県弘前市にある城で、桜の名所としても知られます。"
+  },
+  {
+    "id": "q013",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "青森県",
+    "factKey": "aomori-nebuta",
+    "question": "青森ねぶたが開催される都道府県はどこでしょう？",
+    "choices": [
+      "青森県",
+      "秋田県",
+      "岩手県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "青森ねぶたは青森市で行われる夏祭りで、大型の灯籠山車が街を巡ります。"
+  },
+  {
+    "id": "q014",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "青森県",
+    "factKey": "aomori-oirase",
+    "question": "奥入瀬渓流がある都道府県はどこでしょう？",
+    "choices": [
+      "青森県",
+      "岩手県",
+      "秋田県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "奥入瀬渓流は十和田湖から流れ出る奥入瀬川沿いの渓流で、青森県十和田市にあります。"
+  },
+  {
+    "id": "q015",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "青森県・秋田県",
+    "factKey": "aomori-towada",
+    "question": "十和田湖がまたがる都道府県の組み合わせはどれでしょう？",
+    "choices": [
+      "青森県と秋田県",
+      "青森県と岩手県",
+      "秋田県と岩手県",
+      "青森県と山形県"
+    ],
+    "answer": 0,
+    "explanation": "十和田湖は青森県と秋田県にまたがるカルデラ湖です。"
+  },
+  {
+    "id": "q016",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "青森県・秋田県",
+    "factKey": "aomori-shirakami",
+    "question": "世界自然遺産「白神山地」がまたがる都道府県はどれでしょう？",
+    "choices": [
+      "青森県と秋田県",
+      "岩手県と秋田県",
+      "青森県と岩手県",
+      "秋田県と山形県"
+    ],
+    "answer": 0,
+    "explanation": "白神山地は青森県と秋田県にまたがり、1993年に世界自然遺産に登録されました。"
+  },
+  {
+    "id": "q017",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "青森県",
+    "factKey": "aomori-senbei-jiru",
+    "question": "せんべい汁で知られる都市はどこでしょう？",
+    "choices": [
+      "八戸市",
+      "弘前市",
+      "青森市",
+      "むつ市"
+    ],
+    "answer": 0,
+    "explanation": "せんべい汁は、南部せんべいを煮込んで食べる青森県八戸地方の郷土料理です。"
+  },
+  {
+    "id": "q018",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "青森県",
+    "factKey": "aomori-sannai",
+    "question": "三内丸山遺跡がある都道府県はどこでしょう？",
+    "choices": [
+      "青森県",
+      "岩手県",
+      "秋田県",
+      "北海道"
+    ],
+    "answer": 0,
+    "explanation": "三内丸山遺跡は青森市にある縄文時代の大規模集落跡で、北海道・北東北の縄文遺跡群の構成資産です。"
+  },
+  {
+    "id": "q019",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "青森県",
+    "factKey": "aomori-hotokegaura",
+    "question": "仏ヶ浦がある都道府県はどこでしょう？",
+    "choices": [
+      "青森県",
+      "岩手県",
+      "秋田県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "仏ヶ浦は青森県下北半島西部の海岸で、凝灰岩の奇岩が並ぶ景勝地です。"
+  },
+  {
+    "id": "q020",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "青森県",
+    "factKey": "aomori-osorezan",
+    "question": "恐山がある都道府県はどこでしょう？",
+    "choices": [
+      "青森県",
+      "岩手県",
+      "秋田県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "恐山は青森県むつ市にある霊場で、宇曽利湖畔の荒涼とした景観で知られます。"
+  },
+  {
+    "id": "q021",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "青森県",
+    "factKey": "aomori-ichigoni",
+    "question": "いちご煮はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "青森県",
+      "岩手県",
+      "宮城県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "いちご煮は、ウニとアワビを澄まし仕立てで煮た青森県八戸地方の郷土料理です。"
+  },
+  {
+    "id": "q022",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "青森県",
+    "factKey": "aomori-dake-kimi",
+    "question": "嶽きみとして知られる農産物の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "青森県",
+      "岩手県",
+      "秋田県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "嶽きみは青森県弘前市周辺の岩木山麓でとれるトウモロコシの呼び名です。"
+  },
+  {
+    "id": "q023",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "岩手県",
+    "factKey": "iwate-chusonji",
+    "question": "中尊寺金色堂がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "青森県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "中尊寺は岩手県平泉町にあり、金色堂は奥州藤原氏ゆかりの建造物です。"
+  },
+  {
+    "id": "q024",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "岩手県",
+    "factKey": "iwate-hiraizumi",
+    "question": "世界文化遺産「平泉」がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "山形県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "平泉は岩手県南西部にあり、中尊寺や毛越寺などを含む資産が世界文化遺産に登録されています。"
+  },
+  {
+    "id": "q025",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "岩手県",
+    "factKey": "iwate-wanko",
+    "question": "わんこそばで知られる都市はどこでしょう？",
+    "choices": [
+      "盛岡市",
+      "仙台市",
+      "秋田市",
+      "青森市"
+    ],
+    "answer": 0,
+    "explanation": "わんこそばは、一口大の椀にそばを次々とよそって食べる岩手県盛岡の郷土料理です。"
+  },
+  {
+    "id": "q026",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "岩手県",
+    "factKey": "iwate-reimen",
+    "question": "盛岡冷麺はどの都道府県の名物でしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "福島県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "盛岡冷麺は、コシのある麺を冷たいスープで食べる岩手県盛岡の名物です。"
+  },
+  {
+    "id": "q027",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "岩手県",
+    "factKey": "iwate-nanbu-tekki",
+    "question": "南部鉄器の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "秋田県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "南部鉄器は岩手県の伝統工芸で、盛岡市や奥州市などで受け継がれています。"
+  },
+  {
+    "id": "q028",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "岩手県",
+    "factKey": "iwate-ryusendo",
+    "question": "龍泉洞がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "秋田県",
+      "青森県"
+    ],
+    "answer": 0,
+    "explanation": "龍泉洞は岩手県岩泉町にある鍾乳洞で、地底湖の青さで知られます。"
+  },
+  {
+    "id": "q029",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "岩手県",
+    "factKey": "iwate-jodogahama",
+    "question": "浄土ヶ浜がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "青森県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "浄土ヶ浜は岩手県宮古市にある海岸で、白い流紋岩と松の景観で知られます。"
+  },
+  {
+    "id": "q030",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "岩手県",
+    "factKey": "iwate-geibikei",
+    "question": "猊鼻渓がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "秋田県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "猊鼻渓は岩手県一関市にある峡谷で、舟下りで知られる景勝地です。"
+  },
+  {
+    "id": "q031",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "岩手県",
+    "factKey": "iwate-jajamen",
+    "question": "盛岡じゃじゃ麺はどの都道府県の名物でしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "福島県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "盛岡じゃじゃ麺は、肉みそをのせた麺を食べる岩手県盛岡の名物です。"
+  },
+  {
+    "id": "q032",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "岩手県",
+    "factKey": "iwate-wayatani-tansu",
+    "question": "岩谷堂箪笥の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "山形県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "岩谷堂箪笥は岩手県奥州市の伝統工芸で、重厚な金具と漆塗りが特徴です。"
+  },
+  {
+    "id": "q033",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "岩手県",
+    "factKey": "iwate-genbikei",
+    "question": "厳美渓がある都道府県はどこでしょう？",
+    "choices": [
+      "岩手県",
+      "宮城県",
+      "秋田県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "厳美渓は岩手県一関市を流れる磐井川の渓谷で、甌穴のある岩肌で知られます。"
+  },
+  {
+    "id": "q034",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-matsushima",
+    "question": "日本三景の一つ「松島」がある都道府県はどこでしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "福島県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "松島は宮城県の松島湾に浮かぶ島々の景勝地で、日本三景の一つです。"
+  },
+  {
+    "id": "q035",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-gyutan",
+    "question": "牛タン焼きが名物として広く知られる都市はどこでしょう？",
+    "choices": [
+      "仙台市",
+      "盛岡市",
+      "山形市",
+      "福島市"
+    ],
+    "answer": 0,
+    "explanation": "牛タン焼きは仙台で広まった名物料理で、厚切りの牛タンを塩味で焼くのが定番です。"
+  },
+  {
+    "id": "q036",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-sendai-castle",
+    "question": "仙台城（青葉城）跡がある都道府県はどこでしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "福島県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "仙台城は伊達政宗が築いた城で、宮城県仙台市の青葉山にあります。"
+  },
+  {
+    "id": "q037",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-zunda",
+    "question": "ずんだ餅はどの都道府県の名物でしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "山形県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "ずんだ餅は、枝豆をすりつぶした餡を餅にからめた宮城県の名物です。"
+  },
+  {
+    "id": "q038",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-sasa-kamaboko",
+    "question": "笹かまぼこはどの都道府県の名物でしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "福島県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "笹かまぼこは笹の葉の形をしたかまぼこで、宮城県の名産品です。"
+  },
+  {
+    "id": "q039",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-zuihoden",
+    "question": "瑞鳳殿がある都道府県はどこでしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "山形県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "瑞鳳殿は伊達政宗の霊廟で、宮城県仙台市にあります。"
+  },
+  {
+    "id": "q040",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-tanabata",
+    "question": "仙台七夕まつりが開催される都道府県はどこでしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "福島県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "仙台七夕まつりは宮城県仙台市の夏祭りで、豪華な吹き流し飾りで知られます。"
+  },
+  {
+    "id": "q041",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-harako",
+    "question": "はらこ飯はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "福島県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "はらこ飯は、鮭の身とイクラを炊き込みご飯にのせた宮城県亘理地方の郷土料理です。"
+  },
+  {
+    "id": "q042",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-shiroishi-umen",
+    "question": "白石温麺の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "宮城県",
+      "福島県",
+      "山形県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "白石温麺は宮城県白石市の名産で、油を使わずに作る細い麺です。"
+  },
+  {
+    "id": "q043",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-akiu",
+    "question": "秋保温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "宮城県",
+      "山形県",
+      "福島県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "秋保温泉は宮城県仙台市太白区にある温泉地です。"
+  },
+  {
+    "id": "q044",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "宮城県",
+    "factKey": "miyagi-hagi-no-tsuki",
+    "question": "萩の月はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "宮城県",
+      "岩手県",
+      "山形県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "萩の月は、カスタードクリームをスポンジ生地で包んだ宮城県仙台の銘菓です。"
+  },
+  {
+    "id": "q045",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "秋田県",
+    "factKey": "akita-kanto",
+    "question": "竿燈まつりが開催される都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "青森県",
+      "岩手県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "秋田竿燈まつりは秋田市の夏祭りで、提灯を連ねた竿燈を操る妙技が見どころです。"
+  },
+  {
+    "id": "q046",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "秋田県",
+    "factKey": "akita-namahage",
+    "question": "なまはげの行事で知られる都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "青森県",
+      "岩手県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "なまはげは秋田県男鹿地方に伝わる来訪神の行事で、大晦日に家々を訪れます。"
+  },
+  {
+    "id": "q047",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "秋田県",
+    "factKey": "akita-kiritanpo",
+    "question": "きりたんぽはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "秋田県",
+      "岩手県",
+      "山形県",
+      "青森県"
+    ],
+    "answer": 0,
+    "explanation": "きりたんぽは、つぶしたご飯を杉の棒に巻き付けて焼いた秋田県の郷土料理です。"
+  },
+  {
+    "id": "q048",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "秋田県",
+    "factKey": "akita-kakunodate",
+    "question": "角館の武家屋敷通りがある都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "岩手県",
+      "山形県",
+      "宮城県"
+    ],
+    "answer": 0,
+    "explanation": "角館は秋田県仙北市にあり、黒板塀と武家屋敷の町並みが残ります。"
+  },
+  {
+    "id": "q049",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "秋田県",
+    "factKey": "akita-tazawako",
+    "question": "田沢湖がある都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "岩手県",
+      "青森県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "田沢湖は秋田県仙北市にあるカルデラ湖で、日本で最も深い湖として知られます。"
+  },
+  {
+    "id": "q050",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "秋田県",
+    "factKey": "akita-inaniwa",
+    "question": "稲庭うどんの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "山形県",
+      "岩手県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "稲庭うどんは秋田県湯沢市稲庭町の伝統的な手延べうどんです。"
+  },
+  {
+    "id": "q051",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "秋田県",
+    "factKey": "akita-hinai",
+    "question": "比内地鶏の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "岩手県",
+      "山形県",
+      "青森県"
+    ],
+    "answer": 0,
+    "explanation": "比内地鶏は秋田県の地鶏で、きりたんぽ鍋などの郷土料理に使われます。"
+  },
+  {
+    "id": "q052",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "秋田県",
+    "factKey": "akita-nyuto",
+    "question": "乳頭温泉郷がある都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "岩手県",
+      "山形県",
+      "青森県"
+    ],
+    "answer": 0,
+    "explanation": "乳頭温泉郷は秋田県仙北市の山あいにある複数の温泉宿からなる温泉郷です。"
+  },
+  {
+    "id": "q053",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "秋田県",
+    "factKey": "akita-oga",
+    "question": "男鹿半島がある都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "青森県",
+      "山形県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "男鹿半島は秋田県西部に突き出した半島で、なまはげや入道崎で知られます。"
+  },
+  {
+    "id": "q054",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "秋田県",
+    "factKey": "akita-iburigakko",
+    "question": "いぶりがっこはどの都道府県の漬物でしょう？",
+    "choices": [
+      "秋田県",
+      "山形県",
+      "岩手県",
+      "青森県"
+    ],
+    "answer": 0,
+    "explanation": "いぶりがっこは、大根を燻してから米ぬかなどで漬けた秋田県の漬物です。"
+  },
+  {
+    "id": "q055",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "秋田県",
+    "factKey": "akita-kamakura",
+    "question": "横手のかまくらが行われる都道府県はどこでしょう？",
+    "choices": [
+      "秋田県",
+      "山形県",
+      "岩手県",
+      "青森県"
+    ],
+    "answer": 0,
+    "explanation": "横手のかまくらは秋田県横手市の冬の行事で、雪で作ったかまくらに水神を祭ります。"
+  },
+  {
+    "id": "q056",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "山形県",
+    "factKey": "yamagata-yamadera",
+    "question": "山寺（立石寺）がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "宮城県",
+      "福島県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "立石寺は山形県山形市にある天台宗の寺院で、山寺の名で親しまれています。"
+  },
+  {
+    "id": "q057",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "山形県",
+    "factKey": "yamagata-ginzan",
+    "question": "銀山温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "秋田県",
+      "宮城県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "銀山温泉は山形県尾花沢市にある温泉地で、大正ロマンを感じる木造旅館街で知られます。"
+  },
+  {
+    "id": "q058",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "山形県",
+    "factKey": "yamagata-tamakon",
+    "question": "玉こんにゃくが名物として親しまれている都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "宮城県",
+      "福島県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "玉こんにゃくは山形県の名物で、醤油だれで煮た玉状のこんにゃくを串に刺して食べます。"
+  },
+  {
+    "id": "q059",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山形県",
+    "factKey": "yamagata-zao",
+    "question": "蔵王温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "宮城県",
+      "福島県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "蔵王温泉は山形県山形市にある温泉地で、冬の樹氷でも知られます。"
+  },
+  {
+    "id": "q060",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "山形県",
+    "factKey": "yamagata-dewasanzan",
+    "question": "出羽三山がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "秋田県",
+      "宮城県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "出羽三山は月山・羽黒山・湯殿山の総称で、山形県の修験の山として知られます。"
+  },
+  {
+    "id": "q061",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "山形県",
+    "factKey": "yamagata-hiyashi-ramen",
+    "question": "冷やしラーメンが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "宮城県",
+      "福島県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "冷やしラーメンは山形県の名物で、冷たいスープに麺と具を合わせた一杯です。"
+  },
+  {
+    "id": "q062",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山形県",
+    "factKey": "yamagata-mogami",
+    "question": "最上川が流れる都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "秋田県",
+      "宮城県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "最上川は山形県を流れる大河で、芭蕉の句にも詠まれた舟運の川です。"
+  },
+  {
+    "id": "q063",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "山形県",
+    "factKey": "yamagata-dadacha",
+    "question": "だだちゃ豆の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "宮城県",
+      "新潟県",
+      "秋田県"
+    ],
+    "answer": 0,
+    "explanation": "だだちゃ豆は山形県庄内地方で栽培される枝豆の在来品種です。"
+  },
+  {
+    "id": "q064",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "山形県",
+    "factKey": "yamagata-hagurosan",
+    "question": "羽黒山五重塔がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "秋田県",
+      "宮城県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "羽黒山五重塔は山形県鶴岡市の羽黒山にある国宝の塔です。"
+  },
+  {
+    "id": "q065",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "山形県",
+    "factKey": "yamagata-yonezawa-beef",
+    "question": "米沢牛の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "宮城県",
+      "福島県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "米沢牛は山形県米沢地方で肥育される黒毛和牛の銘柄です。"
+  },
+  {
+    "id": "q066",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "福島県",
+    "factKey": "fukushima-tsuruga",
+    "question": "鶴ヶ城（会津若松城）がある都道府県はどこでしょう？",
+    "choices": [
+      "福島県",
+      "山形県",
+      "宮城県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "鶴ヶ城は福島県会津若松市にある城で、赤瓦の天守が目印です。"
+  },
+  {
+    "id": "q067",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "福島県",
+    "factKey": "fukushima-kitakata",
+    "question": "喜多方ラーメンはどの都道府県の名物でしょう？",
+    "choices": [
+      "福島県",
+      "山形県",
+      "新潟県",
+      "宮城県"
+    ],
+    "answer": 0,
+    "explanation": "喜多方ラーメンは福島県喜多方市の名物で、朝から食べる習慣でも知られます。"
+  },
+  {
+    "id": "q068",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "福島県",
+    "factKey": "fukushima-ouchijuku",
+    "question": "大内宿がある都道府県はどこでしょう？",
+    "choices": [
+      "福島県",
+      "栃木県",
+      "山形県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "大内宿は福島県下郷町にある宿場町で、茅葺き屋根の町並みが残ります。"
+  },
+  {
+    "id": "q069",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "福島県",
+    "factKey": "fukushima-goshikinuma",
+    "question": "五色沼がある都道府県はどこでしょう？",
+    "choices": [
+      "福島県",
+      "山形県",
+      "宮城県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "五色沼は福島県北塩原村の裏磐梯にある湖沼群で、湖ごとに異なる水色を見せます。"
+  },
+  {
+    "id": "q070",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "福島県",
+    "factKey": "fukushima-bandai",
+    "question": "磐梯山がある都道府県はどこでしょう？",
+    "choices": [
+      "福島県",
+      "山形県",
+      "宮城県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "磐梯山は福島県にある火山で、会津富士とも呼ばれます。"
+  },
+  {
+    "id": "q071",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "福島県",
+    "factKey": "fukushima-akabeko",
+    "question": "赤べこはどの都道府県の郷土玩具でしょう？",
+    "choices": [
+      "福島県",
+      "山形県",
+      "宮城県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "赤べこは福島県会津地方の郷土玩具で、赤い牛の張り子です。"
+  },
+  {
+    "id": "q072",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "福島県",
+    "factKey": "fukushima-mamadoru",
+    "question": "ままどおるはどの都道府県の銘菓でしょう？",
+    "choices": [
+      "福島県",
+      "宮城県",
+      "山形県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "ままどおるは、バター風味の生地で餡を包んだ福島県の銘菓です。"
+  },
+  {
+    "id": "q073",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "福島県",
+    "factKey": "fukushima-miharu",
+    "question": "三春滝桜がある都道府県はどこでしょう？",
+    "choices": [
+      "福島県",
+      "宮城県",
+      "山形県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "三春滝桜は福島県三春町にあるベニシダレザクラの巨木です。"
+  },
+  {
+    "id": "q074",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "福島県",
+    "factKey": "fukushima-tonohetsuri",
+    "question": "塔のへつりがある都道府県はどこでしょう？",
+    "choices": [
+      "福島県",
+      "栃木県",
+      "山形県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "塔のへつりは福島県下郷町にある奇岩の景勝地で、浸食された岩壁が塔のように見えます。"
+  },
+  {
+    "id": "q075",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "福島県",
+    "factKey": "fukushima-usukawa",
+    "question": "薄皮饅頭はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "福島県",
+      "宮城県",
+      "山形県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "薄皮饅頭は福島県郡山市の銘菓で、薄い皮で餡を包んだ饅頭です。"
+  },
+  {
+    "id": "q076",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-kairakuen",
+    "question": "日本三名園の一つ「偕楽園」がある都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "栃木県",
+      "群馬県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "偕楽園は水戸市にある庭園で、梅の名所として知られ、日本三名園の一つです。"
+  },
+  {
+    "id": "q077",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-fukuroda",
+    "question": "袋田の滝がある都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "栃木県",
+      "福島県",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "袋田の滝は茨城県大子町にある滝で、四段に落ちる姿から四度の滝とも呼ばれます。"
+  },
+  {
+    "id": "q078",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-natto",
+    "question": "水戸納豆が名産として知られる都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "栃木県",
+      "群馬県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "水戸納豆は茨城県水戸市周辺の名産で、藁苞に包んだ納豆でも知られます。"
+  },
+  {
+    "id": "q079",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-tsukuba",
+    "question": "筑波山がある都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "栃木県",
+      "群馬県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "筑波山は茨城県つくば市などにある山で、男体山と女体山の双峰からなります。"
+  },
+  {
+    "id": "q080",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-oarai",
+    "question": "大洗磯前神社がある都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "千葉県",
+      "福島県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "大洗磯前神社は茨城県大洗町にあり、海上の岩礁に立つ鳥居で知られます。"
+  },
+  {
+    "id": "q081",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-anko",
+    "question": "あんこう鍋が郷土料理として知られる都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "千葉県",
+      "福島県",
+      "宮城県"
+    ],
+    "answer": 0,
+    "explanation": "あんこう鍋は茨城県の郷土料理で、あんこうの身と肝を味噌仕立てで煮込みます。"
+  },
+  {
+    "id": "q082",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-kashima",
+    "question": "鹿島神宮がある都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "千葉県",
+      "栃木県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "鹿島神宮は茨城県鹿嶋市にある古社で、武甕槌大神を祀ります。"
+  },
+  {
+    "id": "q083",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-hoshiimo",
+    "question": "干し芋の産地として広く知られる都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "千葉県",
+      "栃木県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "干し芋は茨城県、とくにひたちなか市周辺の名産として広く知られています。"
+  },
+  {
+    "id": "q084",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-kasumigaura",
+    "question": "霞ヶ浦がある都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "千葉県",
+      "栃木県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "霞ヶ浦は茨城県南東部にある湖で、日本で二番目に広い湖です。"
+  },
+  {
+    "id": "q085",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "茨城県",
+    "factKey": "ibaraki-kasama",
+    "question": "笠間焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "茨城県",
+      "栃木県",
+      "群馬県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "笠間焼は茨城県笠間市の陶磁器で、日常使いの器から芸術作品まで作られています。"
+  },
+  {
+    "id": "q086",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-toshogu",
+    "question": "日光東照宮がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "茨城県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "日光東照宮は栃木県日光市にあり、徳川家康を祀る神社です。"
+  },
+  {
+    "id": "q087",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-nikko-heritage",
+    "question": "世界文化遺産「日光の社寺」がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "長野県",
+      "山梨県"
+    ],
+    "answer": 0,
+    "explanation": "日光の社寺は栃木県日光市にあり、二荒山神社、東照宮、輪王寺からなります。"
+  },
+  {
+    "id": "q088",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-utsunomiya-gyoza",
+    "question": "宇都宮餃子が名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "茨城県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "宇都宮餃子は栃木県宇都宮市の名物で、焼き餃子を中心に多くの店が軒を連ねます。"
+  },
+  {
+    "id": "q089",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-kegon",
+    "question": "華厳の滝がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "福島県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "華厳の滝は栃木県日光市にあり、中禅寺湖から流れ落ちる落差約97メートルの滝です。"
+  },
+  {
+    "id": "q090",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-chuzenji",
+    "question": "中禅寺湖がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "福島県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "中禅寺湖は栃木県日光市にある湖で、男体山の噴火によってできた堰止湖です。"
+  },
+  {
+    "id": "q091",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-sano-ramen",
+    "question": "佐野ラーメンはどの都道府県の名物でしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "茨城県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "佐野ラーメンは栃木県佐野市の名物で、青竹打ちの縮れ麺と醤油スープが特徴です。"
+  },
+  {
+    "id": "q092",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-kinugawa",
+    "question": "鬼怒川温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "福島県",
+      "茨城県"
+    ],
+    "answer": 0,
+    "explanation": "鬼怒川温泉は栃木県日光市にある温泉地で、鬼怒川沿いに旅館が並びます。"
+  },
+  {
+    "id": "q093",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-mashiko",
+    "question": "益子焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "茨城県",
+      "群馬県",
+      "福島県"
+    ],
+    "answer": 0,
+    "explanation": "益子焼は栃木県益子町の陶磁器で、民藝運動とも深く結びついています。"
+  },
+  {
+    "id": "q094",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-ashikaga",
+    "question": "足利学校がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "埼玉県",
+      "茨城県"
+    ],
+    "answer": 0,
+    "explanation": "足利学校は栃木県足利市にある中世の学校跡で、日本最古の学校と伝えられます。"
+  },
+  {
+    "id": "q095",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "栃木県",
+    "factKey": "tochigi-oya",
+    "question": "大谷資料館がある都道府県はどこでしょう？",
+    "choices": [
+      "栃木県",
+      "群馬県",
+      "茨城県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "大谷資料館は栃木県宇都宮市の大谷石採掘場跡を公開した施設です。"
+  },
+  {
+    "id": "q096",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "群馬県",
+    "factKey": "gunma-kusatsu",
+    "question": "草津温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "長野県",
+      "栃木県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "草津温泉は群馬県草津町にある温泉地で、湯畑が中心の景観として知られます。"
+  },
+  {
+    "id": "q097",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "群馬県",
+    "factKey": "gunma-tomioka",
+    "question": "世界文化遺産「富岡製糸場」がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "長野県",
+      "埼玉県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "富岡製糸場は群馬県富岡市にあり、明治時代の官営模範工場として世界遺産に登録されています。"
+  },
+  {
+    "id": "q098",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "群馬県",
+    "factKey": "gunma-mizusawa",
+    "question": "水沢うどんの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "埼玉県",
+      "栃木県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "水沢うどんは群馬県渋川市伊香保町水沢の名物うどんです。"
+  },
+  {
+    "id": "q099",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "群馬県",
+    "factKey": "gunma-ikaho",
+    "question": "伊香保温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "栃木県",
+      "長野県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "伊香保温泉は群馬県渋川市にある温泉地で、石段街がシンボルです。"
+  },
+  {
+    "id": "q100",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "群馬県",
+    "factKey": "gunma-haruna",
+    "question": "榛名山がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "栃木県",
+      "長野県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "榛名山は群馬県中央部の火山で、山頂に榛名湖があります。"
+  },
+  {
+    "id": "q101",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "群馬県",
+    "factKey": "gunma-yakimanju",
+    "question": "焼きまんじゅうが郷土の味として親しまれている都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "埼玉県",
+      "栃木県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "焼きまんじゅうは、蒸した饅頭に甘辛い味噌だれを塗って焼く群馬県の郷土食です。"
+  },
+  {
+    "id": "q102",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "群馬県",
+    "factKey": "gunma-takasaki-daruma",
+    "question": "高崎だるまの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "埼玉県",
+      "栃木県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "高崎だるまは群馬県高崎市周辺で作られる縁起物のだるまです。"
+  },
+  {
+    "id": "q103",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "群馬県",
+    "factKey": "gunma-fukiware",
+    "question": "吹割の滝がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "栃木県",
+      "長野県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "吹割の滝は群馬県沼田市にある滝で、片品川の岩盤が裂けたような景観です。"
+  },
+  {
+    "id": "q104",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "群馬県",
+    "factKey": "gunma-myogi",
+    "question": "妙義山がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "長野県",
+      "埼玉県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "妙義山は群馬県南西部にある奇岩の山で、日本三大奇景の一つに数えられます。"
+  },
+  {
+    "id": "q105",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "群馬県",
+    "factKey": "gunma-shimonita",
+    "question": "下仁田ネギの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "群馬県",
+      "埼玉県",
+      "長野県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "下仁田ネギは群馬県下仁田町周辺の伝統野菜で、加熱すると甘みが増します。"
+  },
+  {
+    "id": "q106",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-kawagoe",
+    "question": "小江戸と呼ばれる川越の蔵造りの町並みがある都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "千葉県",
+      "東京都",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "川越は埼玉県の都市で、蔵造りの町並みから小江戸と呼ばれます。"
+  },
+  {
+    "id": "q107",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-chichibu-yomatsuri",
+    "question": "秩父夜祭が開催される都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "群馬県",
+      "東京都",
+      "山梨県"
+    ],
+    "answer": 0,
+    "explanation": "秩父夜祭は埼玉県秩父市の冬祭りで、豪華な笠鉾・屋台と花火が見どころです。"
+  },
+  {
+    "id": "q108",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-soka-senbei",
+    "question": "草加せんべいの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "千葉県",
+      "東京都",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "草加せんべいは埼玉県草加市の名産で、日光街道の宿場町で広まりました。"
+  },
+  {
+    "id": "q109",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-nagatoro",
+    "question": "長瀞の岩畳がある都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "群馬県",
+      "東京都",
+      "山梨県"
+    ],
+    "answer": 0,
+    "explanation": "長瀞は埼玉県秩父郡長瀞町にあり、荒川沿いの岩畳と舟下りで知られます。"
+  },
+  {
+    "id": "q110",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-kitain",
+    "question": "喜多院がある都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "東京都",
+      "千葉県",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "喜多院は埼玉県川越市にある天台宗の寺院で、徳川家ゆかりの建造物が残ります。"
+  },
+  {
+    "id": "q111",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-sayama",
+    "question": "狭山茶の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "静岡県",
+      "京都府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "狭山茶は埼玉県西部を中心に生産される緑茶です。"
+  },
+  {
+    "id": "q112",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-hikawa",
+    "question": "武蔵一宮氷川神社がある都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "東京都",
+      "千葉県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "武蔵一宮氷川神社は埼玉県さいたま市大宮区にある神社です。"
+  },
+  {
+    "id": "q113",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-mitsumine",
+    "question": "三峯神社がある都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "東京都",
+      "群馬県",
+      "山梨県"
+    ],
+    "answer": 0,
+    "explanation": "三峯神社は埼玉県秩父市の山中にある神社で、日本武尊などを祀ります。"
+  },
+  {
+    "id": "q114",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-gyoda-tabi",
+    "question": "行田の足袋づくりで知られる都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "群馬県",
+      "栃木県",
+      "東京都"
+    ],
+    "answer": 0,
+    "explanation": "行田は埼玉県の都市で、足袋の産地として発展しました。"
+  },
+  {
+    "id": "q115",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "埼玉県",
+    "factKey": "saitama-kinchakuda",
+    "question": "巾着田の曼珠沙華で知られる都道府県はどこでしょう？",
+    "choices": [
+      "埼玉県",
+      "東京都",
+      "群馬県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "巾着田は埼玉県日高市にあり、秋の曼珠沙華の群生で知られます。"
+  },
+  {
+    "id": "q116",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "千葉県",
+    "factKey": "chiba-naritasan",
+    "question": "成田山新勝寺がある都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "東京都",
+      "茨城県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "成田山新勝寺は千葉県成田市にある真言宗の大本山です。"
+  },
+  {
+    "id": "q117",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "千葉県",
+    "factKey": "chiba-inubosaki",
+    "question": "犬吠埼がある都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "茨城県",
+      "神奈川県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "犬吠埼は千葉県銚子市にある岬で、白い灯台がシンボルです。"
+  },
+  {
+    "id": "q118",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "千葉県",
+    "factKey": "chiba-peanut",
+    "question": "落花生の産地として広く知られる都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "茨城県",
+      "神奈川県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "千葉県は落花生の産地として広く知られ、煎った豆や菓子に加工されます。"
+  },
+  {
+    "id": "q119",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "千葉県",
+    "factKey": "chiba-kujukuri",
+    "question": "九十九里浜がある都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "茨城県",
+      "神奈川県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "九十九里浜は千葉県東部の太平洋岸に続く長い砂浜です。"
+  },
+  {
+    "id": "q120",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "千葉県",
+    "factKey": "chiba-nokogiri",
+    "question": "鋸山がある都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "神奈川県",
+      "静岡県",
+      "茨城県"
+    ],
+    "answer": 0,
+    "explanation": "鋸山は千葉県の房総半島中部にある山で、石切り場跡と地獄のぞきで知られます。"
+  },
+  {
+    "id": "q121",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "千葉県",
+    "factKey": "chiba-namero",
+    "question": "なめろうはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "千葉県",
+      "神奈川県",
+      "静岡県",
+      "茨城県"
+    ],
+    "answer": 0,
+    "explanation": "なめろうは、アジなどの青魚を味噌や薬味とともにたたいた房総の郷土料理です。"
+  },
+  {
+    "id": "q122",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "千葉県",
+    "factKey": "chiba-sawara",
+    "question": "佐原の町並みが残る都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "茨城県",
+      "埼玉県",
+      "栃木県"
+    ],
+    "answer": 0,
+    "explanation": "佐原は千葉県香取市にあり、小野川沿いの商家の町並みが残ります。"
+  },
+  {
+    "id": "q123",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "千葉県",
+    "factKey": "chiba-katori",
+    "question": "香取神宮がある都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "茨城県",
+      "埼玉県",
+      "東京都"
+    ],
+    "answer": 0,
+    "explanation": "香取神宮は千葉県香取市にある古社で、経津主大神を祀ります。"
+  },
+  {
+    "id": "q124",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "千葉県",
+    "factKey": "chiba-yoro",
+    "question": "養老渓谷がある都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "神奈川県",
+      "静岡県",
+      "茨城県"
+    ],
+    "answer": 0,
+    "explanation": "養老渓谷は千葉県の房総丘陵にある渓谷で、紅葉と温泉で知られます。"
+  },
+  {
+    "id": "q125",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "千葉県",
+    "factKey": "chiba-futomaki",
+    "question": "房総の郷土料理として知られる太巻き寿司の発祥地がある都道府県はどこでしょう？",
+    "choices": [
+      "千葉県",
+      "神奈川県",
+      "茨城県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "太巻き寿司は千葉県の房総地方で、祭りや祝いの席に作られてきた郷土料理です。"
+  },
+  {
+    "id": "q126",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "東京都",
+    "factKey": "tokyo-sensoji",
+    "question": "浅草寺がある都道府県はどこでしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "埼玉県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "浅草寺は東京都台東区にある寺院で、雷門と仲見世通りで知られます。"
+  },
+  {
+    "id": "q127",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "東京都",
+    "factKey": "tokyo-skytree",
+    "question": "東京スカイツリーがある都道府県はどこでしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "千葉県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "東京スカイツリーは東京都墨田区にある電波塔で、高さ634メートルです。"
+  },
+  {
+    "id": "q128",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "東京都",
+    "factKey": "tokyo-meiji",
+    "question": "明治神宮がある都道府県はどこでしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "埼玉県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "明治神宮は東京都渋谷区にあり、明治天皇と昭憲皇太后を祀ります。"
+  },
+  {
+    "id": "q129",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "東京都",
+    "factKey": "tokyo-monja",
+    "question": "もんじゃ焼きが下町の味として親しまれている地域はどこでしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "千葉県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "もんじゃ焼きは東京都の月島などで親しまれてきた鉄板焼きの料理です。"
+  },
+  {
+    "id": "q130",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "東京都",
+    "factKey": "tokyo-imperial",
+    "question": "皇居がある都道府県はどこでしょう？",
+    "choices": [
+      "東京都",
+      "京都府",
+      "神奈川県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "皇居は東京都千代田区にあり、江戸城跡を中心とする区域です。"
+  },
+  {
+    "id": "q131",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "東京都",
+    "factKey": "tokyo-takao",
+    "question": "高尾山がある都道府県はどこでしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "埼玉県",
+      "山梨県"
+    ],
+    "answer": 0,
+    "explanation": "高尾山は東京都八王子市にある山で、薬王院と登山道で知られます。"
+  },
+  {
+    "id": "q132",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "東京都",
+    "factKey": "tokyo-fukagawa",
+    "question": "深川めしはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "千葉県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "深川めしは、アサリなどの貝を味噌仕立てで煮てご飯にかけた東京深川の郷土料理です。"
+  },
+  {
+    "id": "q133",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "東京都",
+    "factKey": "tokyo-kaminari",
+    "question": "雷おこしはどの地域の銘菓でしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "千葉県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "雷おこしは浅草の銘菓で、炒った米などを飴で固めた菓子です。"
+  },
+  {
+    "id": "q134",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "東京都",
+    "factKey": "tokyo-sanjusangendo",
+    "question": "国立西洋美術館本館がある都道府県はどこでしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "京都府",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "国立西洋美術館本館は東京都台東区にあり、ル・コルビュジエの建築作品として世界遺産に登録されています。"
+  },
+  {
+    "id": "q135",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "東京都",
+    "factKey": "tokyo-shibamata",
+    "question": "柴又帝釈天がある都道府県はどこでしょう？",
+    "choices": [
+      "東京都",
+      "千葉県",
+      "神奈川県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "柴又帝釈天は東京都葛飾区柴又にある寺院で、題経寺の通称です。"
+  },
+  {
+    "id": "q136",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "東京都",
+    "factKey": "tokyo-ningyo",
+    "question": "人形焼はどの地域の銘菓でしょう？",
+    "choices": [
+      "東京都",
+      "神奈川県",
+      "千葉県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "人形焼は人形の型で焼いた小さな焼き菓子で、浅草などの土産として知られます。"
+  },
+  {
+    "id": "q137",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-daibutsu",
+    "question": "鎌倉の大仏（高徳院の阿弥陀如来坐像）がある都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "東京都",
+      "静岡県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "鎌倉大仏は神奈川県鎌倉市の高徳院にある阿弥陀如来の坐像です。"
+  },
+  {
+    "id": "q138",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-tsurugaoka",
+    "question": "鶴岡八幡宮がある都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "東京都",
+      "静岡県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "鶴岡八幡宮は神奈川県鎌倉市にある神社で、源頼朝ゆかりの社です。"
+  },
+  {
+    "id": "q139",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-hakone",
+    "question": "箱根がある都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "静岡県",
+      "山梨県",
+      "東京都"
+    ],
+    "answer": 0,
+    "explanation": "箱根は神奈川県南西部の温泉・観光地で、芦ノ湖や関所跡があります。"
+  },
+  {
+    "id": "q140",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-hato",
+    "question": "鳩サブレーはどの都市の銘菓でしょう？",
+    "choices": [
+      "鎌倉市",
+      "横浜市",
+      "小田原市",
+      "藤沢市"
+    ],
+    "answer": 0,
+    "explanation": "鳩サブレーは神奈川県鎌倉市の銘菓で、鳩の形をしたバタークッキーです。"
+  },
+  {
+    "id": "q141",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-enoshima",
+    "question": "江の島がある都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "静岡県",
+      "千葉県",
+      "東京都"
+    ],
+    "answer": 0,
+    "explanation": "江の島は神奈川県藤沢市にある島で、橋で本土と結ばれています。"
+  },
+  {
+    "id": "q142",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-chinatown",
+    "question": "横浜中華街がある都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "東京都",
+      "兵庫県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "横浜中華街は神奈川県横浜市中区にある中華街です。"
+  },
+  {
+    "id": "q143",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-shumai",
+    "question": "崎陽軒のシウマイが名物として知られる都市はどこでしょう？",
+    "choices": [
+      "横浜市",
+      "鎌倉市",
+      "川崎市",
+      "横須賀市"
+    ],
+    "answer": 0,
+    "explanation": "崎陽軒のシウマイは神奈川県横浜市の名物として親しまれています。"
+  },
+  {
+    "id": "q144",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-shirasu",
+    "question": "湘南のしらすが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "静岡県",
+      "千葉県",
+      "東京都"
+    ],
+    "answer": 0,
+    "explanation": "しらすは神奈川県の湘南地域で水揚げされ、生しらすや釜揚げしらすとして親しまれます。"
+  },
+  {
+    "id": "q145",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-kawasaki-daishi",
+    "question": "川崎大師（平間寺）がある都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "東京都",
+      "千葉県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "川崎大師は神奈川県川崎市にある真言宗の寺院で、正式名称は金剛山金乗院平間寺です。"
+  },
+  {
+    "id": "q146",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-odawara-kamaboko",
+    "question": "小田原かまぼこはどの都道府県の名産でしょう？",
+    "choices": [
+      "神奈川県",
+      "静岡県",
+      "東京都",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "小田原かまぼこは神奈川県小田原市の水産練り製品です。"
+  },
+  {
+    "id": "q147",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "神奈川県",
+    "factKey": "kanagawa-ashinoko",
+    "question": "芦ノ湖がある都道府県はどこでしょう？",
+    "choices": [
+      "神奈川県",
+      "静岡県",
+      "山梨県",
+      "東京都"
+    ],
+    "answer": 0,
+    "explanation": "芦ノ湖は神奈川県箱根町にあるカルデラ湖で、富士山を望む景観で知られます。"
+  },
+  {
+    "id": "q148",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "新潟県",
+    "factKey": "niigata-sado",
+    "question": "佐渡島がある都道府県はどこでしょう？",
+    "choices": [
+      "新潟県",
+      "富山県",
+      "石川県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "佐渡島は新潟県に属する日本海の島で、金山遺跡が世界文化遺産に登録されています。"
+  },
+  {
+    "id": "q149",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "新潟県",
+    "factKey": "niigata-sasadango",
+    "question": "笹団子はどの都道府県の名物でしょう？",
+    "choices": [
+      "新潟県",
+      "長野県",
+      "富山県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "笹団子は、よもぎを練り込んだ団子を笹の葉で包んだ新潟県の郷土菓子です。"
+  },
+  {
+    "id": "q150",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "新潟県",
+    "factKey": "niigata-yahiko",
+    "question": "弥彦神社がある都道府県はどこでしょう？",
+    "choices": [
+      "新潟県",
+      "富山県",
+      "長野県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "弥彦神社は新潟県弥彦村にある神社で、越後国一宮として知られます。"
+  },
+  {
+    "id": "q151",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "新潟県",
+    "factKey": "niigata-kiyotsu",
+    "question": "清津峡がある都道府県はどこでしょう？",
+    "choices": [
+      "新潟県",
+      "長野県",
+      "群馬県",
+      "富山県"
+    ],
+    "answer": 0,
+    "explanation": "清津峡は新潟県十日町市にある峡谷で、柱状節理の岩壁が続きます。"
+  },
+  {
+    "id": "q152",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "新潟県",
+    "factKey": "niigata-yuzawa",
+    "question": "越後湯沢温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "新潟県",
+      "長野県",
+      "群馬県",
+      "富山県"
+    ],
+    "answer": 0,
+    "explanation": "越後湯沢温泉は新潟県湯沢町にある温泉地です。"
+  },
+  {
+    "id": "q153",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "新潟県",
+    "factKey": "niigata-hegisoba",
+    "question": "へぎそばはどの都道府県の名物でしょう？",
+    "choices": [
+      "新潟県",
+      "長野県",
+      "山形県",
+      "富山県"
+    ],
+    "answer": 0,
+    "explanation": "へぎそばは、布海苔をつなぎに使った新潟県のそばで、へぎと呼ばれる器に盛られます。"
+  },
+  {
+    "id": "q154",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "新潟県",
+    "factKey": "niigata-tarekatsu",
+    "question": "タレカツ丼はどの都市の名物でしょう？",
+    "choices": [
+      "新潟市",
+      "長岡市",
+      "上越市",
+      "三条市"
+    ],
+    "answer": 0,
+    "explanation": "タレカツ丼は新潟市の名物で、甘辛いタレにくぐらせた薄いとんかつをご飯にのせます。"
+  },
+  {
+    "id": "q155",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "新潟県",
+    "factKey": "niigata-sado-gold",
+    "question": "佐渡島の金山がある都道府県はどこでしょう？",
+    "choices": [
+      "新潟県",
+      "島根県",
+      "秋田県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "佐渡島の金山は新潟県佐渡市にあり、2024年に世界文化遺産に登録されました。"
+  },
+  {
+    "id": "q156",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "新潟県",
+    "factKey": "niigata-tochio",
+    "question": "栃尾の油揚げはどの都道府県の名物でしょう？",
+    "choices": [
+      "新潟県",
+      "長野県",
+      "富山県",
+      "山形県"
+    ],
+    "answer": 0,
+    "explanation": "栃尾の油揚げは新潟県長岡市栃尾地区の名物で、厚みのある大きな油揚げです。"
+  },
+  {
+    "id": "q157",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "新潟県",
+    "factKey": "niigata-tsubame",
+    "question": "金属洋食器などの金属加工で知られる産地がある都道府県はどこでしょう？",
+    "choices": [
+      "新潟県",
+      "富山県",
+      "大阪府",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "燕三条地域は新潟県にあり、金属洋食器や金物の産地として知られます。"
+  },
+  {
+    "id": "q158",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "富山県",
+    "factKey": "toyama-tateyama",
+    "question": "立山の室堂がある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "長野県",
+      "石川県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "室堂は富山県立山町にある立山の観光拠点で、立山黒部アルペンルートの富山側にあります。"
+  },
+  {
+    "id": "q159",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "富山県",
+    "factKey": "toyama-masu",
+    "question": "ますのすしはどの都道府県の名物でしょう？",
+    "choices": [
+      "富山県",
+      "石川県",
+      "新潟県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "ますのすしは、円形の木型に鱒と酢飯を詰めた富山県の名物です。"
+  },
+  {
+    "id": "q160",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "富山県",
+    "factKey": "toyama-kurobe",
+    "question": "黒部峡谷がある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "長野県",
+      "新潟県",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "黒部峡谷は富山県東部を流れる黒部川の峡谷で、トロッコ電車でも知られます。"
+  },
+  {
+    "id": "q161",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "富山県",
+    "factKey": "toyama-gokayama",
+    "question": "世界文化遺産の合掌造り集落「五箇山」がある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "岐阜県",
+      "石川県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "五箇山は富山県南砺市にある合掌造り集落で、白川郷とともに世界遺産に登録されています。"
+  },
+  {
+    "id": "q162",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "富山県",
+    "factKey": "toyama-shiroebi",
+    "question": "白えびが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "石川県",
+      "新潟県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "白えびは富山湾の名物で、刺身や天ぷら、かき揚げなどで親しまれます。"
+  },
+  {
+    "id": "q163",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "富山県",
+    "factKey": "toyama-black",
+    "question": "富山ブラックと呼ばれるラーメンがある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "石川県",
+      "新潟県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "富山ブラックは、濃い醤油色のスープと太麺が特徴の富山県のラーメンです。"
+  },
+  {
+    "id": "q164",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "富山県",
+    "factKey": "toyama-amaharashi",
+    "question": "雨晴海岸がある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "石川県",
+      "新潟県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "雨晴海岸は富山県高岡市にあり、晴れた日に富山湾越しの立山連峰を望めます。"
+  },
+  {
+    "id": "q165",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "富山県",
+    "factKey": "toyama-takaoka",
+    "question": "高岡銅器の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "石川県",
+      "新潟県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "高岡銅器は富山県高岡市の伝統工芸で、仏具や花器などが作られてきました。"
+  },
+  {
+    "id": "q166",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "富山県",
+    "factKey": "toyama-inami",
+    "question": "井波彫刻の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "石川県",
+      "福井県",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "井波彫刻は富山県南砺市井波の木彫刻で、欄間や獅子頭などが知られます。"
+  },
+  {
+    "id": "q167",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "富山県",
+    "factKey": "toyama-shomyo",
+    "question": "称名滝がある都道府県はどこでしょう？",
+    "choices": [
+      "富山県",
+      "石川県",
+      "長野県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "称名滝は富山県立山町にある滝で、日本有数の落差を持つことで知られます。"
+  },
+  {
+    "id": "q168",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-kenrokuen",
+    "question": "日本三名園の一つ「兼六園」がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "兼六園は金沢市にある大名庭園で、日本三名園の一つです。"
+  },
+  {
+    "id": "q169",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-kanazawa-castle",
+    "question": "金沢城がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "金沢城は石川県金沢市にあり、加賀前田家の居城でした。"
+  },
+  {
+    "id": "q170",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-gold-leaf",
+    "question": "金箔の産地として広く知られる都市はどこでしょう？",
+    "choices": [
+      "金沢市",
+      "高岡市",
+      "福井市",
+      "富山市"
+    ],
+    "answer": 0,
+    "explanation": "金沢は石川県の都市で、国内の金箔生産の中心地として知られます。"
+  },
+  {
+    "id": "q171",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-higashi",
+    "question": "ひがし茶屋街がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "京都府"
+    ],
+    "answer": 0,
+    "explanation": "ひがし茶屋街は金沢市にある茶屋街で、出格子の町家が残ります。"
+  },
+  {
+    "id": "q172",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-wajima",
+    "question": "輪島塗の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "輪島塗は石川県輪島市の漆器で、堅牢な下地と蒔絵で知られます。"
+  },
+  {
+    "id": "q173",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-kutani",
+    "question": "九谷焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "九谷焼は石川県南部を中心に焼かれる色絵磁器です。"
+  },
+  {
+    "id": "q174",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-kaga-yuzen",
+    "question": "加賀友禅の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "京都府",
+      "富山県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "加賀友禅は石川県金沢で発展した友禅染で、写実的な草花模様が特徴です。"
+  },
+  {
+    "id": "q175",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-shiroyone",
+    "question": "白米千枚田がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "白米千枚田は石川県輪島市にある棚田で、日本海に面した斜面に小さな田が連なります。"
+  },
+  {
+    "id": "q176",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-wakura",
+    "question": "和倉温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "和倉温泉は石川県七尾市にある温泉地で、能登半島の東側にあります。"
+  },
+  {
+    "id": "q177",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "石川県",
+    "factKey": "ishikawa-jibuni",
+    "question": "治部煮はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "石川県",
+      "富山県",
+      "福井県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "治部煮は、鴨肉やすだれ麩を醤油仕立てで煮た石川県の郷土料理です。"
+  },
+  {
+    "id": "q178",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "福井県",
+    "factKey": "fukui-eiheiji",
+    "question": "永平寺がある都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "岐阜県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "永平寺は福井県永平寺町にある曹洞宗の大本山で、道元が開いた寺院です。"
+  },
+  {
+    "id": "q179",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "福井県",
+    "factKey": "fukui-tojinbo",
+    "question": "東尋坊がある都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "京都府",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "東尋坊は福井県坂井市にある断崖の景勝地で、柱状節理の岩壁が海に面します。"
+  },
+  {
+    "id": "q180",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "福井県",
+    "factKey": "fukui-echizen-gani",
+    "question": "越前がにが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "京都府",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "越前がには福井県沖でとれるズワイガニのブランド名です。"
+  },
+  {
+    "id": "q181",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "福井県",
+    "factKey": "fukui-ichijodani",
+    "question": "一乗谷朝倉氏遺跡がある都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "岐阜県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "一乗谷朝倉氏遺跡は福井市にある戦国時代の城下町遺跡です。"
+  },
+  {
+    "id": "q182",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "福井県",
+    "factKey": "fukui-habutae",
+    "question": "羽二重餅はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "京都府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "羽二重餅は、やわらかな求肥にきな粉などをまぶした福井県の銘菓です。"
+  },
+  {
+    "id": "q183",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "福井県",
+    "factKey": "fukui-oroshi-soba",
+    "question": "越前おろしそばはどの都道府県の名物でしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "富山県",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "越前おろしそばは、大根おろしをたっぷりのせた福井県のそばです。"
+  },
+  {
+    "id": "q184",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "福井県",
+    "factKey": "fukui-mikata",
+    "question": "三方五湖がある都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "滋賀県",
+      "京都府",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "三方五湖は福井県若狭地方にある五つの湖の総称です。"
+  },
+  {
+    "id": "q185",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "福井県",
+    "factKey": "fukui-hashi",
+    "question": "若狭塗箸の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "京都府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "若狭塗箸は福井県小浜市の伝統工芸で、漆と貝殻などを用いた装飾が特徴です。"
+  },
+  {
+    "id": "q186",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "福井県",
+    "factKey": "fukui-maruoka",
+    "question": "丸岡城がある都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "滋賀県",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "丸岡城は福井県坂井市にある城で、霞ヶ城とも呼ばれます。"
+  },
+  {
+    "id": "q187",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "福井県",
+    "factKey": "fukui-kehi",
+    "question": "気比の松原がある都道府県はどこでしょう？",
+    "choices": [
+      "福井県",
+      "石川県",
+      "京都府",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "気比の松原は福井県敦賀市にある松原で、日本三大松原の一つに数えられます。"
+  },
+  {
+    "id": "q188",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-fuji-five",
+    "question": "富士五湖がある都道府県はどこでしょう？",
+    "choices": [
+      "山梨県",
+      "静岡県",
+      "神奈川県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "富士五湖は山梨県の富士山北麓にある本栖湖・精進湖・西湖・河口湖・山中湖の総称です。"
+  },
+  {
+    "id": "q189",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-houtou",
+    "question": "ほうとうはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "静岡県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "ほうとうは、幅広の麺をかぼちゃなどの野菜とともに味噌仕立てで煮た山梨県の郷土料理です。"
+  },
+  {
+    "id": "q190",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-shingen",
+    "question": "信玄餅はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "静岡県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "信玄餅は、きな粉をまぶした餅に黒蜜をかけて食べる山梨県の銘菓です。"
+  },
+  {
+    "id": "q191",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-shosenkyo",
+    "question": "昇仙峡がある都道府県はどこでしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "静岡県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "昇仙峡は山梨県甲府市と甲斐市にまたがる渓谷で、奇岩と清流の景観です。"
+  },
+  {
+    "id": "q192",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-minobu",
+    "question": "身延山久遠寺がある都道府県はどこでしょう？",
+    "choices": [
+      "山梨県",
+      "静岡県",
+      "長野県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "身延山久遠寺は山梨県身延町にある日蓮宗の総本山です。"
+  },
+  {
+    "id": "q193",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-takeda",
+    "question": "武田神社がある都道府県はどこでしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "静岡県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "武田神社は山梨県甲府市にあり、武田信玄を祀ります。躑躅ヶ崎館跡に鎮座します。"
+  },
+  {
+    "id": "q194",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-wine",
+    "question": "甲州ワインの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "山形県",
+      "北海道"
+    ],
+    "answer": 0,
+    "explanation": "甲州ワインは山梨県で生産されるワインで、甲州種のブドウがよく知られます。"
+  },
+  {
+    "id": "q195",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-yoshida-udon",
+    "question": "吉田のうどんはどの都道府県の名物でしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "静岡県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "吉田のうどんは山梨県富士吉田市周辺の名物で、かたい麺と馬肉などが特徴です。"
+  },
+  {
+    "id": "q196",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-kofu-castle",
+    "question": "甲府城跡がある都道府県はどこでしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "静岡県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "甲府城は山梨県甲府市にある城跡で、舞鶴城とも呼ばれます。"
+  },
+  {
+    "id": "q197",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "山梨県",
+    "factKey": "yamanashi-inden",
+    "question": "甲州印伝の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "山梨県",
+      "長野県",
+      "静岡県",
+      "東京都"
+    ],
+    "answer": 0,
+    "explanation": "甲州印伝は山梨県の伝統工芸で、鹿革に漆で模様を付けた製品です。"
+  },
+  {
+    "id": "q198",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "長野県",
+    "factKey": "nagano-zenkoji",
+    "question": "善光寺がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "新潟県",
+      "山梨県",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "善光寺は長野県長野市にある寺院で、宗派を超えて信仰を集めてきました。"
+  },
+  {
+    "id": "q199",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "長野県",
+    "factKey": "nagano-matsumoto-castle",
+    "question": "松本城がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "山梨県",
+      "岐阜県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "松本城は長野県松本市にある城で、黒い下見板の天守が現存します。"
+  },
+  {
+    "id": "q200",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "長野県",
+    "factKey": "nagano-kamikochi",
+    "question": "上高地がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "岐阜県",
+      "富山県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "上高地は長野県松本市にある梓川上流の高原盆地で、穂高連峰を望めます。"
+  },
+  {
+    "id": "q201",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "長野県",
+    "factKey": "nagano-soba",
+    "question": "信州そばが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "山梨県",
+      "新潟県",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "信州そばは長野県のそばの総称で、冷たいざるそばなどが広く親しまれます。"
+  },
+  {
+    "id": "q202",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "長野県",
+    "factKey": "nagano-karuizawa",
+    "question": "軽井沢がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "群馬県",
+      "山梨県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "軽井沢は長野県東部の高原の町で、避暑地として発展しました。"
+  },
+  {
+    "id": "q203",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "長野県",
+    "factKey": "nagano-suwa",
+    "question": "諏訪大社がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "山梨県",
+      "岐阜県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "諏訪大社は長野県の諏訪湖周辺に上社と下社があり、御柱祭で知られます。"
+  },
+  {
+    "id": "q204",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "長野県",
+    "factKey": "nagano-oyaki",
+    "question": "おやきはどの都道府県の郷土食でしょう？",
+    "choices": [
+      "長野県",
+      "山梨県",
+      "新潟県",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "おやきは、野菜やあんを包んで焼いたり蒸したりする長野県の郷土食です。"
+  },
+  {
+    "id": "q205",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "長野県",
+    "factKey": "nagano-nozawana",
+    "question": "野沢菜の漬物が名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "新潟県",
+      "山梨県",
+      "群馬県"
+    ],
+    "answer": 0,
+    "explanation": "野沢菜は長野県の伝統野菜で、漬け物として広く親しまれます。"
+  },
+  {
+    "id": "q206",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "長野県",
+    "factKey": "nagano-jigokudani",
+    "question": "地獄谷野猿公苑がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "群馬県",
+      "新潟県",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "地獄谷野猿公苑は長野県山ノ内町にあり、温泉に入るニホンザルで知られます。"
+  },
+  {
+    "id": "q207",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "長野県",
+    "factKey": "nagano-tsumago",
+    "question": "妻籠宿がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "岐阜県",
+      "山梨県",
+      "愛知県"
+    ],
+    "answer": 0,
+    "explanation": "妻籠宿は長野県南木曽町にある中山道の宿場町で、町並みが保存されています。"
+  },
+  {
+    "id": "q208",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "長野県",
+    "factKey": "nagano-kiso-shikki",
+    "question": "木曽漆器の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "長野県",
+      "岐阜県",
+      "石川県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "木曽漆器は長野県木曽地方の伝統工芸で、木地に漆を塗った盆や椀などが作られます。"
+  },
+  {
+    "id": "q209",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-shirakawa",
+    "question": "世界文化遺産「白川郷」がある都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "富山県",
+      "長野県",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "白川郷は岐阜県白川村にある合掌造り集落で、五箇山とともに世界遺産に登録されています。"
+  },
+  {
+    "id": "q210",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-takayama",
+    "question": "高山の古い町並みが残る都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "長野県",
+      "富山県",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "高山は岐阜県の都市で、三町の古い町並みや朝市で知られます。"
+  },
+  {
+    "id": "q211",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-gero",
+    "question": "下呂温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "長野県",
+      "愛知県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "下呂温泉は岐阜県下呂市にある温泉地です。"
+  },
+  {
+    "id": "q212",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-hida-beef",
+    "question": "飛騨牛の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "長野県",
+      "三重県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "飛騨牛は岐阜県で肥育される黒毛和牛の銘柄です。"
+  },
+  {
+    "id": "q213",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-gujo",
+    "question": "郡上八幡の古い町並みがある都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "滋賀県",
+      "福井県",
+      "愛知県"
+    ],
+    "answer": 0,
+    "explanation": "郡上八幡は岐阜県郡上市にあり、水の町と踊りの町として知られます。"
+  },
+  {
+    "id": "q214",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-ukai",
+    "question": "長良川鵜飼が行われる都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "愛知県",
+      "三重県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "長良川鵜飼は岐阜市で行われる伝統漁で、鵜を使ってアユを捕ります。"
+  },
+  {
+    "id": "q215",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-houba",
+    "question": "朴葉みそはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "岐阜県",
+      "長野県",
+      "富山県",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "朴葉みそは、朴の葉に味噌と具をのせて焼く岐阜県飛騨地方の郷土料理です。"
+  },
+  {
+    "id": "q216",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-seki",
+    "question": "関の刃物の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "大阪府",
+      "新潟県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "関の刃物は岐阜県関市の伝統工芸で、包丁やはさみなどが作られます。"
+  },
+  {
+    "id": "q217",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-mino-washi",
+    "question": "美濃和紙の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "福井県",
+      "高知県",
+      "島根県"
+    ],
+    "answer": 0,
+    "explanation": "美濃和紙は岐阜県美濃市などで漉かれてきた和紙で、ユネスコ無形文化遺産にも登録されています。"
+  },
+  {
+    "id": "q218",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-hida-no-sato",
+    "question": "飛騨の里がある都道府県はどこでしょう？",
+    "choices": [
+      "岐阜県",
+      "長野県",
+      "富山県",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "飛騨の里は岐阜県高山市にある野外博物館で、飛騨地方の民家が移築されています。"
+  },
+  {
+    "id": "q219",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "岐阜県",
+    "factKey": "gifu-kurikinton",
+    "question": "栗きんとんが銘菓として知られる都市はどこでしょう？",
+    "choices": [
+      "中津川市",
+      "高山市",
+      "岐阜市",
+      "多治見市"
+    ],
+    "answer": 0,
+    "explanation": "栗きんとんは岐阜県中津川市周辺の銘菓で、栗を裏ごしして作る和菓子です。正月料理の栗きんとんとは別の菓子です。"
+  },
+  {
+    "id": "q220",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-miho",
+    "question": "三保の松原がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "神奈川県",
+      "愛知県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "三保の松原は静岡市清水区にある松原で、富士山を望む景観が富士山の世界遺産の構成資産です。"
+  },
+  {
+    "id": "q221",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-atami",
+    "question": "熱海温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "神奈川県",
+      "山梨県",
+      "千葉県"
+    ],
+    "answer": 0,
+    "explanation": "熱海温泉は静岡県熱海市にある温泉地です。"
+  },
+  {
+    "id": "q222",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-unagi-pie",
+    "question": "うなぎパイはどの都道府県の銘菓でしょう？",
+    "choices": [
+      "静岡県",
+      "愛知県",
+      "神奈川県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "うなぎパイは浜名湖名物として知られる静岡県の銘菓です。"
+  },
+  {
+    "id": "q223",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-tea",
+    "question": "静岡茶の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "京都府",
+      "三重県",
+      "埼玉県"
+    ],
+    "answer": 0,
+    "explanation": "静岡県は緑茶の産地として知られ、煎茶などの生産が盛んです。"
+  },
+  {
+    "id": "q224",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-kunozan",
+    "question": "久能山東照宮がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "栃木県",
+      "神奈川県",
+      "愛知県"
+    ],
+    "answer": 0,
+    "explanation": "久能山東照宮は静岡市駿河区の久能山にあり、徳川家康を祀ります。"
+  },
+  {
+    "id": "q225",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-hamana",
+    "question": "浜名湖がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "愛知県",
+      "三重県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "浜名湖は静岡県西部にある汽水湖で、うなぎやアサリでも知られます。"
+  },
+  {
+    "id": "q226",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-sakuraebi",
+    "question": "桜えびの名産地がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "神奈川県",
+      "愛知県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "桜えびは駿河湾でとれる小型のエビで、静岡県の名産です。"
+  },
+  {
+    "id": "q227",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-hamamatsu-gyoza",
+    "question": "浜松餃子はどの都道府県の名物でしょう？",
+    "choices": [
+      "静岡県",
+      "栃木県",
+      "愛知県",
+      "神奈川県"
+    ],
+    "answer": 0,
+    "explanation": "浜松餃子は静岡県浜松市の名物で、円形に並べて焼き、もやしを添えるのが定番です。"
+  },
+  {
+    "id": "q228",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-shiraito",
+    "question": "富士山の湧水で知られる富士宮の白糸の滝がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "山梨県",
+      "神奈川県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "白糸の滝は静岡県富士宮市にあり、富士山の湧水が岩肌を白い糸のように流れ落ちます。"
+  },
+  {
+    "id": "q229",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-kurohanpen",
+    "question": "黒はんぺんはどの都道府県の名物でしょう？",
+    "choices": [
+      "静岡県",
+      "愛知県",
+      "神奈川県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "黒はんぺんは、魚のすり身にイワシなどを加えて作る静岡県の練り製品です。"
+  },
+  {
+    "id": "q230",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "静岡県",
+    "factKey": "shizuoka-shuzenji",
+    "question": "修善寺温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "静岡県",
+      "神奈川県",
+      "山梨県",
+      "愛知県"
+    ],
+    "answer": 0,
+    "explanation": "修善寺温泉は静岡県伊豆市にある温泉地です。"
+  },
+  {
+    "id": "q231",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "愛知県",
+    "factKey": "aichi-hitsumabushi",
+    "question": "ひつまぶしはどの都市の名物でしょう？",
+    "choices": [
+      "名古屋市",
+      "豊橋市",
+      "岡崎市",
+      "豊田市"
+    ],
+    "answer": 0,
+    "explanation": "ひつまぶしは名古屋の名物で、刻んだうなぎをご飯にのせ、そのまま、薬味、出汁茶漬けと食べ進めます。"
+  },
+  {
+    "id": "q232",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "愛知県",
+    "factKey": "aichi-nagoya-castle",
+    "question": "名古屋城がある都道府県はどこでしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "名古屋城は愛知県名古屋市にあり、金のしゃちほこで知られます。"
+  },
+  {
+    "id": "q233",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "愛知県",
+    "factKey": "aichi-atsuta",
+    "question": "熱田神宮がある都道府県はどこでしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "熱田神宮は愛知県名古屋市熱田区にあり、三種の神器の一つ草薙神剣を祀るとされます。"
+  },
+  {
+    "id": "q234",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "愛知県",
+    "factKey": "aichi-misokatsu",
+    "question": "味噌カツが名物として知られる都市はどこでしょう？",
+    "choices": [
+      "名古屋市",
+      "豊橋市",
+      "一宮市",
+      "春日井市"
+    ],
+    "answer": 0,
+    "explanation": "味噌カツは、とんかつに赤味噌だれをかけた名古屋の名物です。"
+  },
+  {
+    "id": "q235",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "愛知県",
+    "factKey": "aichi-inuyama",
+    "question": "犬山城がある都道府県はどこでしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "犬山城は愛知県犬山市にある城で、現存天守の一つです。木曽川を見下ろす位置に建ちます。"
+  },
+  {
+    "id": "q236",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "愛知県",
+    "factKey": "aichi-kishimen",
+    "question": "きしめんはどの都道府県の名物でしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "きしめんは平たく幅広のうどんで、名古屋を中心に親しまれています。"
+  },
+  {
+    "id": "q237",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "愛知県",
+    "factKey": "aichi-tebasaki",
+    "question": "手羽先の唐揚げが名物として知られる都市はどこでしょう？",
+    "choices": [
+      "名古屋市",
+      "豊橋市",
+      "岡崎市",
+      "豊田市"
+    ],
+    "answer": 0,
+    "explanation": "手羽先の唐揚げは名古屋の名物で、甘辛いタレと胡椒が特徴です。"
+  },
+  {
+    "id": "q238",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "愛知県",
+    "factKey": "aichi-hatcho",
+    "question": "八丁味噌の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "八丁味噌は愛知県岡崎市八丁町周辺で作られる豆味噌です。"
+  },
+  {
+    "id": "q239",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "愛知県",
+    "factKey": "aichi-seto",
+    "question": "瀬戸焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "瀬戸焼は愛知県瀬戸市の陶磁器で、日本六古窯の一つに数えられます。"
+  },
+  {
+    "id": "q240",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "愛知県",
+    "factKey": "aichi-arimatsu",
+    "question": "有松絞りの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "有松絞りは愛知県名古屋市緑区有松の絞り染で、東海道の宿場町で発展しました。"
+  },
+  {
+    "id": "q241",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "愛知県",
+    "factKey": "aichi-toyokawa",
+    "question": "豊川稲荷がある都道府県はどこでしょう？",
+    "choices": [
+      "愛知県",
+      "岐阜県",
+      "三重県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "豊川稲荷は愛知県豊川市にある寺院で、正式名称は円福山豊川閣妙厳寺です。"
+  },
+  {
+    "id": "q242",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "三重県",
+    "factKey": "mie-ise",
+    "question": "伊勢神宮がある都道府県はどこでしょう？",
+    "choices": [
+      "三重県",
+      "奈良県",
+      "和歌山県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "伊勢神宮は三重県伊勢市を中心に鎮座する神社で、内宮と外宮があります。"
+  },
+  {
+    "id": "q243",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "三重県",
+    "factKey": "mie-meotoiwa",
+    "question": "夫婦岩がある都道府県はどこでしょう？",
+    "choices": [
+      "三重県",
+      "和歌山県",
+      "静岡県",
+      "愛知県"
+    ],
+    "answer": 0,
+    "explanation": "夫婦岩は三重県伊勢市二見町の海岸にあり、二つの岩がしめ縄で結ばれています。"
+  },
+  {
+    "id": "q244",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "三重県",
+    "factKey": "mie-akafuku",
+    "question": "赤福はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "三重県",
+      "奈良県",
+      "和歌山県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "赤福は伊勢の銘菓で、餅にこし餡をのせた和菓子です。"
+  },
+  {
+    "id": "q245",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "三重県",
+    "factKey": "mie-matsusaka",
+    "question": "松阪牛の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "三重県",
+      "滋賀県",
+      "兵庫県",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "松阪牛は三重県松阪地方で肥育される黒毛和牛の銘柄です。"
+  },
+  {
+    "id": "q246",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "三重県",
+    "factKey": "mie-ise-udon",
+    "question": "伊勢うどんはどの都道府県の名物でしょう？",
+    "choices": [
+      "三重県",
+      "奈良県",
+      "和歌山県",
+      "愛知県"
+    ],
+    "answer": 0,
+    "explanation": "伊勢うどんは、やわらかい太麺にたまり醤油のたれを絡めて食べる三重県のうどんです。"
+  },
+  {
+    "id": "q247",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "三重県",
+    "factKey": "mie-toba",
+    "question": "鳥羽水族館がある都道府県はどこでしょう？",
+    "choices": [
+      "三重県",
+      "和歌山県",
+      "愛知県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "鳥羽水族館は三重県鳥羽市にある水族館です。"
+  },
+  {
+    "id": "q248",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "三重県",
+    "factKey": "mie-iga",
+    "question": "伊賀流忍者の里として知られる地域がある都道府県はどこでしょう？",
+    "choices": [
+      "三重県",
+      "滋賀県",
+      "奈良県",
+      "和歌山県"
+    ],
+    "answer": 0,
+    "explanation": "伊賀は三重県西部の地域で、伊賀流忍者の里として知られます。"
+  },
+  {
+    "id": "q249",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "三重県",
+    "factKey": "mie-tekone",
+    "question": "てこね寿司はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "三重県",
+      "和歌山県",
+      "愛知県",
+      "静岡県"
+    ],
+    "answer": 0,
+    "explanation": "てこね寿司は、醤油だれに漬けたカツオなどを酢飯にのせた三重県志摩地方の郷土料理です。"
+  },
+  {
+    "id": "q250",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "三重県",
+    "factKey": "mie-seki",
+    "question": "東海道の関宿が残る都道府県はどこでしょう？",
+    "choices": [
+      "三重県",
+      "滋賀県",
+      "奈良県",
+      "岐阜県"
+    ],
+    "answer": 0,
+    "explanation": "関宿は三重県亀山市にある東海道の宿場町で、町並みが保存されています。"
+  },
+  {
+    "id": "q251",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "三重県",
+    "factKey": "mie-pearl",
+    "question": "御木本真珠で知られる地域がある都道府県はどこでしょう？",
+    "choices": [
+      "三重県",
+      "愛媛県",
+      "長崎県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "御木本幸吉が真円真珠の養殖に成功したのは三重県の英虞湾周辺です。"
+  },
+  {
+    "id": "q252",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-biwa",
+    "question": "日本最大の湖「琵琶湖」がある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "福井県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "琵琶湖は滋賀県にある日本最大の湖です。"
+  },
+  {
+    "id": "q253",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-hikone",
+    "question": "彦根城がある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "岐阜県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "彦根城は滋賀県彦根市にある城で、現存天守の一つです。"
+  },
+  {
+    "id": "q254",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-enryakuji",
+    "question": "延暦寺がある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "奈良県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "延暦寺は比叡山にある天台宗の総本山で、滋賀県大津市にあります。"
+  },
+  {
+    "id": "q255",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-omihachiman",
+    "question": "近江八幡の古い町並みがある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "岐阜県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "近江八幡は滋賀県の都市で、八幡堀沿いの町家が残ります。"
+  },
+  {
+    "id": "q256",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-funazushi",
+    "question": "鮒ずしはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "福井県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "鮒ずしは、ニゴロブナを塩とご飯で発酵させた滋賀県のなれずしです。"
+  },
+  {
+    "id": "q257",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-omi-beef",
+    "question": "近江牛の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "三重県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "近江牛は滋賀県で肥育される黒毛和牛の銘柄です。"
+  },
+  {
+    "id": "q258",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-shigaraki",
+    "question": "信楽焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "三重県",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "信楽焼は滋賀県甲賀市信楽町の陶磁器で、たぬきの置物でも知られます。日本六古窯の一つです。"
+  },
+  {
+    "id": "q259",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-ishiyamadera",
+    "question": "石山寺がある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "奈良県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "石山寺は滋賀県大津市にある寺院で、紫式部が『源氏物語』の構想を得た地と伝えられます。"
+  },
+  {
+    "id": "q260",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-shirahige",
+    "question": "白鬚神社の湖中大鳥居がある都道府県はどこでしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "福井県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "白鬚神社は滋賀県高島市にあり、琵琶湖に立つ大鳥居で知られます。"
+  },
+  {
+    "id": "q261",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "滋賀県",
+    "factKey": "shiga-chojifu",
+    "question": "丁子麩はどの都道府県の名産でしょう？",
+    "choices": [
+      "滋賀県",
+      "京都府",
+      "奈良県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "丁子麩は、丁子の形をした焼き麩で、滋賀県の名産です。"
+  },
+  {
+    "id": "q262",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-kinkaku",
+    "question": "金閣（鹿苑寺）がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "金閣寺は京都市北区にある寺院で、正式名称は鹿苑寺です。舎利殿が金箔で覆われています。"
+  },
+  {
+    "id": "q263",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-kiyomizu",
+    "question": "清水寺がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "清水寺は京都市東山区にある寺院で、舞台造りの本堂で知られます。"
+  },
+  {
+    "id": "q264",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-fushimi",
+    "question": "伏見稲荷大社がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "伏見稲荷大社は京都市伏見区にあり、千本鳥居で知られます。"
+  },
+  {
+    "id": "q265",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-arashiyama",
+    "question": "嵐山がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "嵐山は京都市西京区にある景勝地で、渡月橋や竹林の小径で知られます。"
+  },
+  {
+    "id": "q266",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "京都府",
+    "factKey": "kyoto-yatsuhashi",
+    "question": "八つ橋はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "八つ橋は京都の銘菓で、米粉と砂糖、桂皮などで作る焼き菓子や生八つ橋があります。"
+  },
+  {
+    "id": "q267",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-nijo",
+    "question": "二条城がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "二条城は京都市中京区にある城で、徳川家康が築き、大政奉還の舞台ともなりました。"
+  },
+  {
+    "id": "q268",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-ginkaku",
+    "question": "銀閣（慈照寺）がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "銀閣寺は京都市左京区にある寺院で、正式名称は慈照寺です。"
+  },
+  {
+    "id": "q269",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-amanohashidate",
+    "question": "日本三景の一つ「天橋立」がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "兵庫県",
+      "福井県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "天橋立は京都府宮津市にある砂州で、日本三景の一つです。"
+  },
+  {
+    "id": "q270",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-byodoin",
+    "question": "平等院鳳凰堂がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "平等院は京都府宇治市にある寺院で、鳳凰堂が国宝です。十円硬貨の図柄にもなっています。"
+  },
+  {
+    "id": "q271",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "京都府",
+    "factKey": "kyoto-uji-tea",
+    "question": "宇治茶の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "静岡県",
+      "奈良県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "宇治茶は京都府宇治地方を中心に生産される緑茶で、玉露や抹茶でも知られます。"
+  },
+  {
+    "id": "q272",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-sanjusangendo",
+    "question": "三十三間堂がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "三十三間堂は京都市東山区にある蓮華王院の本堂で、千一体の千手観音像が並びます。"
+  },
+  {
+    "id": "q273",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "京都府",
+    "factKey": "kyoto-nishijin",
+    "question": "西陣織の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "大阪府",
+      "奈良県",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "西陣織は京都市上京区の西陣を中心に織られてきた先染めの絹織物です。"
+  },
+  {
+    "id": "q274",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "京都府",
+    "factKey": "kyoto-kiyomizu-yaki",
+    "question": "清水焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "滋賀県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "清水焼は京都の陶磁器で、清水坂周辺から広がった焼き物です。"
+  },
+  {
+    "id": "q275",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "大阪府",
+    "factKey": "osaka-castle",
+    "question": "大阪城がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "京都府",
+      "兵庫県",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "大阪城は大阪市中央区にある城で、豊臣秀吉が築いた城として知られます。"
+  },
+  {
+    "id": "q276",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "大阪府",
+    "factKey": "osaka-dotonbori",
+    "question": "道頓堀がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "京都府",
+      "兵庫県",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "道頓堀は大阪市中央区の繁華街で、戎橋や看板建築で知られます。"
+  },
+  {
+    "id": "q277",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "大阪府",
+    "factKey": "osaka-takoyaki",
+    "question": "たこ焼きが名物として広く知られる都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "兵庫県",
+      "京都府",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "たこ焼きは、小麦粉の生地にタコを入れて焼く大阪の名物です。"
+  },
+  {
+    "id": "q278",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "大阪府",
+    "factKey": "osaka-kushikatsu",
+    "question": "串カツが名物として親しまれている都市はどこでしょう？",
+    "choices": [
+      "大阪市",
+      "京都市",
+      "神戸市",
+      "奈良市"
+    ],
+    "answer": 0,
+    "explanation": "串カツは、串に刺した具を衣で揚げた大阪の名物です。"
+  },
+  {
+    "id": "q279",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "大阪府",
+    "factKey": "osaka-tsutenkaku",
+    "question": "通天閣がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "京都府",
+      "兵庫県",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "通天閣は大阪市浪速区にある展望塔で、新世界のシンボルです。"
+  },
+  {
+    "id": "q280",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "大阪府",
+    "factKey": "osaka-sumiyoshi",
+    "question": "住吉大社がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "京都府",
+      "兵庫県",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "住吉大社は大阪市住吉区にある神社で、反橋の太鼓橋で知られます。"
+  },
+  {
+    "id": "q281",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "大阪府",
+    "factKey": "osaka-shitennoji",
+    "question": "四天王寺がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "京都府",
+      "奈良県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "四天王寺は大阪市天王寺区にある寺院で、聖徳太子建立と伝えられます。"
+  },
+  {
+    "id": "q282",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "大阪府",
+    "factKey": "osaka-okonomiyaki",
+    "question": "大阪風お好み焼きの特徴として正しいものはどれでしょう？",
+    "choices": [
+      "生地に具を混ぜて焼く",
+      "麺を生地の上にのせる",
+      "ご飯の上にのせる",
+      "だし巻き卵で包む"
+    ],
+    "answer": 0,
+    "explanation": "大阪風お好み焼きは、小麦粉の生地にキャベツなどの具を混ぜて焼くのが基本です。"
+  },
+  {
+    "id": "q283",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "大阪府",
+    "factKey": "osaka-mozu",
+    "question": "世界文化遺産「百舌鳥・古市古墳群」がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "奈良県",
+      "京都府",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "百舌鳥・古市古墳群は大阪府堺市と羽曳野市などにあり、2019年に世界文化遺産に登録されました。"
+  },
+  {
+    "id": "q284",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "大阪府",
+    "factKey": "osaka-minoo",
+    "question": "箕面の滝がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "京都府",
+      "兵庫県",
+      "奈良県"
+    ],
+    "answer": 0,
+    "explanation": "箕面の滝は大阪府箕面市にある滝で、紅葉の名所としても知られます。"
+  },
+  {
+    "id": "q285",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "大阪府",
+    "factKey": "osaka-sakai-hamono",
+    "question": "堺の刃物の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "大阪府",
+      "岐阜県",
+      "兵庫県",
+      "京都府"
+    ],
+    "answer": 0,
+    "explanation": "堺の刃物は大阪府堺市の伝統工芸で、包丁などが作られてきました。"
+  },
+  {
+    "id": "q286",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-himeji",
+    "question": "世界文化遺産「姫路城」がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "大阪府",
+      "岡山県",
+      "京都府"
+    ],
+    "answer": 0,
+    "explanation": "姫路城は兵庫県姫路市にある城で、白漆喰の姿から白鷺城とも呼ばれ、1993年に世界遺産に登録されました。"
+  },
+  {
+    "id": "q287",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-arima",
+    "question": "有馬温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "大阪府",
+      "京都府",
+      "和歌山県"
+    ],
+    "answer": 0,
+    "explanation": "有馬温泉は神戸市北区にある温泉地で、日本三古泉の一つに数えられます。"
+  },
+  {
+    "id": "q288",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-kobe-beef",
+    "question": "神戸牛の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "大阪府",
+      "京都府",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "神戸牛は兵庫県で肥育される但馬牛のうち、定められた基準を満たした肉の銘柄です。"
+  },
+  {
+    "id": "q289",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-kinosaki",
+    "question": "城崎温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "京都府",
+      "鳥取県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "城崎温泉は兵庫県豊岡市にある温泉地で、外湯めぐりで知られます。"
+  },
+  {
+    "id": "q290",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-awaji",
+    "question": "淡路島がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "徳島県",
+      "大阪府",
+      "和歌山県"
+    ],
+    "answer": 0,
+    "explanation": "淡路島は兵庫県に属する瀬戸内海の島で、明石海峡大橋で本州と結ばれています。"
+  },
+  {
+    "id": "q291",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-akashi",
+    "question": "明石焼きはどの都道府県の名物でしょう？",
+    "choices": [
+      "兵庫県",
+      "大阪府",
+      "京都府",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "明石焼きは兵庫県明石市の名物で、卵を多く使った生地にタコを入れて焼き、だしにつけて食べます。"
+  },
+  {
+    "id": "q292",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-ibo",
+    "question": "揖保乃糸の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "奈良県",
+      "大阪府",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "揖保乃糸は兵庫県たつの市周辺で作られる手延べそうめんのブランドです。"
+  },
+  {
+    "id": "q293",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-takeda",
+    "question": "竹田城跡がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "京都府",
+      "大阪府",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "竹田城跡は兵庫県朝来市にある山城跡で、雲海に浮かぶ姿で知られます。"
+  },
+  {
+    "id": "q294",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-ikuno",
+    "question": "生野銀山がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "島根県",
+      "秋田県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "生野銀山は兵庫県朝来市にある銀山で、戦国時代から近代まで採掘が行われました。"
+  },
+  {
+    "id": "q295",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-izushi",
+    "question": "出石そばはどの都道府県の名物でしょう？",
+    "choices": [
+      "兵庫県",
+      "島根県",
+      "京都府",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "出石そばは兵庫県豊岡市出石町の名物で、小皿に分けて供されるのが特徴です。"
+  },
+  {
+    "id": "q296",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "兵庫県",
+    "factKey": "hyogo-banshu",
+    "question": "播州そろばんの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "兵庫県",
+      "大阪府",
+      "島根県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "播州そろばんは兵庫県小野市周辺の伝統工芸です。"
+  },
+  {
+    "id": "q297",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-todaiji",
+    "question": "東大寺の大仏がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "大阪府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "東大寺は奈良市にある寺院で、盧舎那仏の大仏で知られます。"
+  },
+  {
+    "id": "q298",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-horyuji",
+    "question": "世界文化遺産「法隆寺」がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "大阪府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "法隆寺は奈良県斑鳩町にある寺院で、1993年に法隆寺地域の仏教建造物として世界遺産に登録されました。"
+  },
+  {
+    "id": "q299",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-park-deer",
+    "question": "奈良公園のシカで知られる都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "大阪府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "奈良公園は奈良市にあり、野生のシカが暮らすことで知られます。"
+  },
+  {
+    "id": "q300",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-kasuga",
+    "question": "春日大社がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "大阪府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "春日大社は奈良市にある神社で、朱塗りの社殿と多くの灯籠が特徴です。"
+  },
+  {
+    "id": "q301",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-yoshino",
+    "question": "桜の名所として知られる吉野山がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "和歌山県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "吉野山は奈良県吉野町にある山で、桜の名所として古くから知られます。"
+  },
+  {
+    "id": "q302",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "奈良県",
+    "factKey": "nara-kakinoha",
+    "question": "柿の葉寿司はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "奈良県",
+      "和歌山県",
+      "京都府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "柿の葉寿司は、塩漬けのサバやサケを酢飯にのせ、柿の葉で包んだ奈良県の郷土料理です。"
+  },
+  {
+    "id": "q303",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "奈良県",
+    "factKey": "nara-miwa",
+    "question": "三輪そうめんの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "兵庫県",
+      "京都府",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "三輪そうめんは奈良県桜井市三輪地方で作られてきた手延べそうめんです。"
+  },
+  {
+    "id": "q304",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-yakushiji",
+    "question": "薬師寺がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "大阪府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "薬師寺は奈良市にある寺院で、東塔が国宝です。"
+  },
+  {
+    "id": "q305",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-toshodaiji",
+    "question": "唐招提寺がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "大阪府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "唐招提寺は奈良市にある寺院で、鑑真が開いた寺として知られます。"
+  },
+  {
+    "id": "q306",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "奈良県",
+    "factKey": "nara-muroji",
+    "question": "室生寺がある都道府県はどこでしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "三重県",
+      "和歌山県"
+    ],
+    "answer": 0,
+    "explanation": "室生寺は奈良県宇陀市にある寺院で、五重塔や女人高野の呼び名で知られます。"
+  },
+  {
+    "id": "q307",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "奈良県",
+    "factKey": "nara-narazuke",
+    "question": "奈良漬はどの都道府県の名産でしょう？",
+    "choices": [
+      "奈良県",
+      "京都府",
+      "大阪府",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "奈良漬は、酒粕に野菜を漬け込んだ奈良県の漬物です。"
+  },
+  {
+    "id": "q308",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-koyasan",
+    "question": "高野山がある都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "奈良県",
+      "三重県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "高野山は和歌山県高野町にある山上の宗教都市で、空海が開いた金剛峯寺があります。"
+  },
+  {
+    "id": "q309",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-nacho",
+    "question": "那智の滝がある都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "奈良県",
+      "三重県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "那智の滝は和歌山県那智勝浦町にある滝で、落差133メートルの直瀑です。熊野那智大社の別宮としても信仰されます。"
+  },
+  {
+    "id": "q310",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-shirahama",
+    "question": "白浜温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "三重県",
+      "大阪府",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "白浜温泉は和歌山県白浜町にある温泉地で、白い砂浜でも知られます。"
+  },
+  {
+    "id": "q311",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-kumano-hongu",
+    "question": "熊野本宮大社がある都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "奈良県",
+      "三重県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "熊野本宮大社は和歌山県田辺市にある神社で、熊野三山の一つです。"
+  },
+  {
+    "id": "q312",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-ramen",
+    "question": "和歌山ラーメンはどの都道府県の名物でしょう？",
+    "choices": [
+      "和歌山県",
+      "大阪府",
+      "奈良県",
+      "三重県"
+    ],
+    "answer": 0,
+    "explanation": "和歌山ラーメンは、豚骨醤油のスープに早寿司を添えるスタイルでも知られる和歌山県のラーメンです。"
+  },
+  {
+    "id": "q313",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-ume",
+    "question": "紀州南高梅の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "奈良県",
+      "三重県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "紀州南高梅は和歌山県の梅の品種で、梅干しの原料として知られます。"
+  },
+  {
+    "id": "q314",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-hayatama",
+    "question": "熊野速玉大社がある都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "奈良県",
+      "三重県",
+      "大阪府"
+    ],
+    "answer": 0,
+    "explanation": "熊野速玉大社は和歌山県新宮市にある神社で、熊野三山の一つです。"
+  },
+  {
+    "id": "q315",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-sandanbeki",
+    "question": "三段壁がある都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "三重県",
+      "大阪府",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "三段壁は和歌山県白浜町にある断崖で、太平洋に面した景勝地です。"
+  },
+  {
+    "id": "q316",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-kinzanji",
+    "question": "金山寺味噌の産地として知られる都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "奈良県",
+      "大阪府",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "金山寺味噌は、麦麹に大豆や野菜を漬け込んだ味噌で、和歌山県湯浅の名産として知られます。"
+  },
+  {
+    "id": "q317",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "和歌山県",
+    "factKey": "wakayama-yuasa",
+    "question": "湯浅の醤油づくりで知られる都道府県はどこでしょう？",
+    "choices": [
+      "和歌山県",
+      "大阪府",
+      "兵庫県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "湯浅は和歌山県の町で、醤油醸造の発祥地の一つとして知られます。"
+  },
+  {
+    "id": "q318",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-sakyu",
+    "question": "鳥取砂丘がある都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "兵庫県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "鳥取砂丘は鳥取市にある海岸砂丘で、日本を代表する砂丘景観です。"
+  },
+  {
+    "id": "q319",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-daisen",
+    "question": "伯耆富士とも呼ばれる大山がある都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "大山は鳥取県西部にある山で、伯耆富士とも呼ばれます。"
+  },
+  {
+    "id": "q320",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-nashi",
+    "question": "二十世紀梨の産地として知られる都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "長野県"
+    ],
+    "answer": 0,
+    "explanation": "二十世紀梨は鳥取県の名産で、青梨の代表的な品種です。"
+  },
+  {
+    "id": "q321",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-mizuki",
+    "question": "水木しげるロードがある都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "水木しげるロードは鳥取県境港市にあり、妖怪ブロンズ像が並ぶ通りです。"
+  },
+  {
+    "id": "q322",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-gyukotsu",
+    "question": "牛骨ラーメンが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "広島県"
+    ],
+    "answer": 0,
+    "explanation": "牛骨ラーメンは、牛骨を煮出したスープを使う鳥取県のご当地ラーメンです。"
+  },
+  {
+    "id": "q323",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-hakuto",
+    "question": "白兎海岸がある都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "兵庫県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "白兎海岸は鳥取市にある海岸で、『因幡の白兎』の舞台として知られます。"
+  },
+  {
+    "id": "q324",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-misasa",
+    "question": "三朝温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "三朝温泉は鳥取県三朝町にある温泉地で、ラジウム温泉として知られます。"
+  },
+  {
+    "id": "q325",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-tofu-chikuwa",
+    "question": "とうふちくわはどの都道府県の名物でしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "広島県"
+    ],
+    "answer": 0,
+    "explanation": "とうふちくわは、豆腐を混ぜて作る鳥取県のちくわです。"
+  },
+  {
+    "id": "q326",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-uradome",
+    "question": "浦富海岸がある都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "兵庫県",
+      "京都府"
+    ],
+    "answer": 0,
+    "explanation": "浦富海岸は鳥取県岩美町にあるリアス海岸で、山陰海岸ジオパークの一部です。"
+  },
+  {
+    "id": "q327",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "鳥取県",
+    "factKey": "tottori-rakkyo",
+    "question": "砂丘らっきょうの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "鳥取県",
+      "島根県",
+      "岡山県",
+      "福井県"
+    ],
+    "answer": 0,
+    "explanation": "砂丘らっきょうは鳥取砂丘周辺の砂地で栽培されるらっきょうです。"
+  },
+  {
+    "id": "q328",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-izumo",
+    "question": "出雲大社がある都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "広島県"
+    ],
+    "answer": 0,
+    "explanation": "出雲大社は島根県出雲市にある神社で、大国主大神を祀ります。"
+  },
+  {
+    "id": "q329",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-matsue-castle",
+    "question": "松江城がある都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "松江城は島根県松江市にある城で、現存天守の一つです。"
+  },
+  {
+    "id": "q330",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "島根県",
+    "factKey": "shimane-izumo-soba",
+    "question": "出雲そばはどの都道府県の名物でしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "広島県"
+    ],
+    "answer": 0,
+    "explanation": "出雲そばは島根県のそばで、割子そばや釜揚げそばとして親しまれます。"
+  },
+  {
+    "id": "q331",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-adachi",
+    "question": "足立美術館がある都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "岡山県",
+      "広島県"
+    ],
+    "answer": 0,
+    "explanation": "足立美術館は島根県安来市にある美術館で、日本庭園でも知られます。"
+  },
+  {
+    "id": "q332",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-shinji",
+    "question": "宍道湖がある都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "宍道湖は島根県東部にある湖で、夕日の景観やしじみで知られます。"
+  },
+  {
+    "id": "q333",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-iwami",
+    "question": "世界文化遺産「石見銀山」がある都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "石見銀山は島根県大田市にある銀山遺跡で、2007年に世界文化遺産に登録されました。"
+  },
+  {
+    "id": "q334",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "島根県",
+    "factKey": "shimane-shijimi",
+    "question": "宍道湖のしじみが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "宍道湖のヤマトシジミは島根県の名物で、味噌汁などにして食べられます。"
+  },
+  {
+    "id": "q335",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-oki",
+    "question": "隠岐諸島がある都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "隠岐諸島は島根県に属する日本海の島々です。"
+  },
+  {
+    "id": "q336",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-tamatsukuri",
+    "question": "玉造温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "山口県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "玉造温泉は島根県松江市にある温泉地です。"
+  },
+  {
+    "id": "q337",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "島根県",
+    "factKey": "shimane-tsuwano",
+    "question": "津和野の町並みが残る都道府県はどこでしょう？",
+    "choices": [
+      "島根県",
+      "山口県",
+      "広島県",
+      "鳥取県"
+    ],
+    "answer": 0,
+    "explanation": "津和野は島根県の町で、殿町通りや鷺舞、カトリック教会などで知られます。"
+  },
+  {
+    "id": "q338",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "島根県",
+    "factKey": "shimane-botebote",
+    "question": "ぼてぼて茶はどの都道府県の郷土の飲み物でしょう？",
+    "choices": [
+      "島根県",
+      "鳥取県",
+      "岡山県",
+      "広島県"
+    ],
+    "answer": 0,
+    "explanation": "ぼてぼて茶は、番茶にご飯や豆などを入れて泡立てる島根県出雲地方の喫茶文化です。"
+  },
+  {
+    "id": "q339",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "岡山県",
+    "factKey": "okayama-korakuen",
+    "question": "日本三名園の一つ「後楽園」がある都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "兵庫県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "後楽園は岡山市にある大名庭園で、日本三名園の一つです。"
+  },
+  {
+    "id": "q340",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "岡山県",
+    "factKey": "okayama-kurashiki",
+    "question": "倉敷美観地区がある都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "兵庫県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "倉敷美観地区は岡山県倉敷市にあり、白壁の蔵屋敷と倉敷川の景観で知られます。"
+  },
+  {
+    "id": "q341",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "岡山県",
+    "factKey": "okayama-kibidango",
+    "question": "きびだんごが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "香川県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "きびだんごは岡山県の銘菓で、桃太郎伝説とも結びついて親しまれています。"
+  },
+  {
+    "id": "q342",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "岡山県",
+    "factKey": "okayama-castle",
+    "question": "岡山城がある都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "兵庫県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "岡山城は岡山市にある城で、黒い下見板から烏城とも呼ばれます。"
+  },
+  {
+    "id": "q343",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "岡山県",
+    "factKey": "okayama-hakuto",
+    "question": "岡山の白桃が名産として知られる都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "香川県",
+      "山梨県"
+    ],
+    "answer": 0,
+    "explanation": "岡山県は白桃の産地として知られ、清水白桃などの品種が栽培されています。"
+  },
+  {
+    "id": "q344",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "岡山県",
+    "factKey": "okayama-mamakari",
+    "question": "ままかりはどの都道府県の名物でしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "香川県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "ままかりはサッパの別名で、岡山県では酢漬けなどにして親しまれます。"
+  },
+  {
+    "id": "q345",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "岡山県",
+    "factKey": "okayama-bizen",
+    "question": "備前焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "兵庫県",
+      "鳥取県"
+    ],
+    "answer": 0,
+    "explanation": "備前焼は岡山県備前市周辺の陶磁器で、釉薬を使わない焼き締めが特徴です。日本六古窯の一つです。"
+  },
+  {
+    "id": "q346",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "岡山県",
+    "factKey": "okayama-kibitsu",
+    "question": "吉備津神社がある都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "兵庫県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "吉備津神社は岡山市にある神社で、長い廻廊と鳴釜神事で知られます。"
+  },
+  {
+    "id": "q347",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "岡山県",
+    "factKey": "okayama-washuzan",
+    "question": "鷲羽山がある都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "香川県",
+      "広島県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "鷲羽山は岡山県倉敷市にある山で、瀬戸大橋や瀬戸内海を望めます。"
+  },
+  {
+    "id": "q348",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "岡山県",
+    "factKey": "okayama-kojima-denim",
+    "question": "児島のデニム製品で知られる都道府県はどこでしょう？",
+    "choices": [
+      "岡山県",
+      "広島県",
+      "香川県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "児島は岡山県倉敷市の地区で、国産デニムの産地として知られます。"
+  },
+  {
+    "id": "q349",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-itsukushima",
+    "question": "世界文化遺産「厳島神社」がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "山口県",
+      "岡山県",
+      "愛媛県"
+    ],
+    "answer": 0,
+    "explanation": "厳島神社は広島県廿日市市の宮島にあり、海上に立つ大鳥居で知られます。1996年に世界遺産に登録されました。"
+  },
+  {
+    "id": "q350",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-genbaku",
+    "question": "世界文化遺産「原爆ドーム」がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "長崎県",
+      "山口県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "原爆ドームは広島市中区にあり、1996年に世界文化遺産に登録されました。"
+  },
+  {
+    "id": "q351",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-okonomiyaki",
+    "question": "広島風お好み焼きの特徴として正しいものはどれでしょう？",
+    "choices": [
+      "麺を重ねて焼く",
+      "生地に具をすべて混ぜる",
+      "ご飯の上にのせる",
+      "だし巻き卵で包む"
+    ],
+    "answer": 0,
+    "explanation": "広島風お好み焼きは、薄い生地の上にキャベツや麺を重ねて焼くのが特徴です。"
+  },
+  {
+    "id": "q352",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-momiji",
+    "question": "もみじ饅頭はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "広島県",
+      "山口県",
+      "岡山県",
+      "島根県"
+    ],
+    "answer": 0,
+    "explanation": "もみじ饅頭は、もみじの形をした饅頭で、広島県宮島の土産として知られます。"
+  },
+  {
+    "id": "q353",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-onomichi",
+    "question": "坂の町として知られる尾道がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "岡山県",
+      "山口県",
+      "愛媛県"
+    ],
+    "answer": 0,
+    "explanation": "尾道は広島県の港町で、坂道と寺社、文学の町として知られます。"
+  },
+  {
+    "id": "q354",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-tomonoura",
+    "question": "鞆の浦がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "岡山県",
+      "山口県",
+      "愛媛県"
+    ],
+    "answer": 0,
+    "explanation": "鞆の浦は広島県福山市にある港町で、常夜燈や古い町並みが残ります。"
+  },
+  {
+    "id": "q355",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-oyster",
+    "question": "広島かきとして知られる牡蠣の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "岡山県",
+      "山口県",
+      "愛媛県"
+    ],
+    "answer": 0,
+    "explanation": "広島かきは広島県の瀬戸内海で養殖される牡蠣で、焼き牡蠣や牡蠣フライとして親しまれます。"
+  },
+  {
+    "id": "q356",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-lemon",
+    "question": "広島レモンとして知られる柑橘の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "愛媛県",
+      "山口県",
+      "和歌山県"
+    ],
+    "answer": 0,
+    "explanation": "広島県はレモンの産地として知られ、瀬戸内の島々でも栽培されています。"
+  },
+  {
+    "id": "q357",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-castle",
+    "question": "広島城がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "山口県",
+      "岡山県",
+      "島根県"
+    ],
+    "answer": 0,
+    "explanation": "広島城は広島市中区にある城で、毛利輝元が築きました。"
+  },
+  {
+    "id": "q358",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-anago",
+    "question": "あなごめしはどの都道府県の名物でしょう？",
+    "choices": [
+      "広島県",
+      "山口県",
+      "岡山県",
+      "愛媛県"
+    ],
+    "answer": 0,
+    "explanation": "あなごめしは、煮穴子をご飯にのせた広島県宮島などの名物です。"
+  },
+  {
+    "id": "q359",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "広島県",
+    "factKey": "hiroshima-kumano-fude",
+    "question": "熊野筆の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "広島県",
+      "奈良県",
+      "大阪府",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "熊野筆は広島県熊野町の伝統工芸で、書道筆や化粧筆が作られます。"
+  },
+  {
+    "id": "q360",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-kintaikyo",
+    "question": "錦帯橋がある都道府県はどこでしょう？",
+    "choices": [
+      "山口県",
+      "広島県",
+      "島根県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "錦帯橋は山口県岩国市にある木造のアーチ橋で、錦川に架かっています。"
+  },
+  {
+    "id": "q361",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-akiyoshido",
+    "question": "秋芳洞がある都道府県はどこでしょう？",
+    "choices": [
+      "山口県",
+      "広島県",
+      "島根県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "秋芳洞は山口県美祢市にある鍾乳洞で、秋吉台の地下に広がります。"
+  },
+  {
+    "id": "q362",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-fugu",
+    "question": "ふぐ料理が名物として知られる都市はどこでしょう？",
+    "choices": [
+      "下関市",
+      "山口市",
+      "萩市",
+      "岩国市"
+    ],
+    "answer": 0,
+    "explanation": "下関は山口県の都市で、ふぐの取引と料理で知られます。"
+  },
+  {
+    "id": "q363",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-tsunoshima",
+    "question": "角島大橋がある都道府県はどこでしょう？",
+    "choices": [
+      "山口県",
+      "島根県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "角島大橋は山口県下関市の本土と角島を結ぶ橋で、コバルトブルーの海に架かります。"
+  },
+  {
+    "id": "q364",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-akiyoshidai",
+    "question": "秋吉台がある都道府県はどこでしょう？",
+    "choices": [
+      "山口県",
+      "広島県",
+      "島根県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "秋吉台は山口県美祢市に広がるカルスト台地です。"
+  },
+  {
+    "id": "q365",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-kawara-soba",
+    "question": "瓦そばはどの都道府県の名物でしょう？",
+    "choices": [
+      "山口県",
+      "広島県",
+      "福岡県",
+      "島根県"
+    ],
+    "answer": 0,
+    "explanation": "瓦そばは、熱した瓦の上に茶そばと具をのせて食べる山口県の名物です。"
+  },
+  {
+    "id": "q366",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-rurikoji",
+    "question": "瑠璃光寺五重塔がある都道府県はどこでしょう？",
+    "choices": [
+      "山口県",
+      "広島県",
+      "島根県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "瑠璃光寺五重塔は山口市にある国宝の塔です。"
+  },
+  {
+    "id": "q367",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-motonosumi",
+    "question": "元乃隅神社がある都道府県はどこでしょう？",
+    "choices": [
+      "山口県",
+      "島根県",
+      "福岡県",
+      "広島県"
+    ],
+    "answer": 0,
+    "explanation": "元乃隅神社は山口県長門市にあり、海に向かって連なる赤い鳥居で知られます。"
+  },
+  {
+    "id": "q368",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-hagi",
+    "question": "萩焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "山口県",
+      "島根県",
+      "広島県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "萩焼は山口県萩市の陶磁器で、柔らかな土味と釉薬の変化が特徴です。"
+  },
+  {
+    "id": "q369",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "山口県",
+    "factKey": "yamaguchi-uiro",
+    "question": "山口の外郎はどの都道府県の銘菓でしょう？",
+    "choices": [
+      "山口県",
+      "広島県",
+      "福岡県",
+      "島根県"
+    ],
+    "answer": 0,
+    "explanation": "山口の外郎は、米粉などを蒸したういろうで、名古屋のういろうとは別系統の菓子です。"
+  },
+  {
+    "id": "q370",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-naruto",
+    "question": "渦潮で知られる鳴門市がある都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "兵庫県",
+      "香川県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "鳴門市は徳島県にあり、鳴門海峡の渦潮と大鳴門橋で知られます。"
+  },
+  {
+    "id": "q371",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-awaodori",
+    "question": "阿波踊りが開催される都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "香川県",
+      "高知県",
+      "愛媛県"
+    ],
+    "answer": 0,
+    "explanation": "阿波踊りは徳島市などで行われる盆踊りで、徳島県を代表する祭りです。"
+  },
+  {
+    "id": "q372",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-sudachi",
+    "question": "すだちの産地として知られる都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "すだちは徳島県の特産柑橘で、料理の香り付けに使われます。"
+  },
+  {
+    "id": "q373",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-iya",
+    "question": "祖谷のかずら橋がある都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "高知県",
+      "愛媛県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "祖谷のかずら橋は徳島県三好市にある吊り橋で、シラクチカズラで作られています。"
+  },
+  {
+    "id": "q374",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-oboke",
+    "question": "大歩危・小歩危がある都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "高知県",
+      "愛媛県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "大歩危・小歩危は徳島県を流れる吉野川の峡谷です。"
+  },
+  {
+    "id": "q375",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-ramen",
+    "question": "徳島ラーメンはどの都道府県の名物でしょう？",
+    "choices": [
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "徳島ラーメンは、豚骨醤油のスープに甘辛い豚バラ肉をのせるスタイルで知られます。"
+  },
+  {
+    "id": "q376",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-naruto-kintoki",
+    "question": "鳴門金時の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "鳴門金時は徳島県鳴門地方で栽培されるサツマイモの品種です。"
+  },
+  {
+    "id": "q377",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-otsuka",
+    "question": "大塚国際美術館がある都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "大塚国際美術館は徳島県鳴門市にある陶板名画の美術館です。"
+  },
+  {
+    "id": "q378",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-udatsu",
+    "question": "うだつの町並みが残る都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "うだつの町並みは徳島県美馬市脇町にあり、防火壁のうだつが残る商家町です。"
+  },
+  {
+    "id": "q379",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "徳島県",
+    "factKey": "tokushima-aizome",
+    "question": "阿波藍の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "阿波藍は徳島県の伝統的な藍染で、吉野川流域で栽培と加工が行われてきました。"
+  },
+  {
+    "id": "q380",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "香川県",
+    "factKey": "kagawa-kotohira",
+    "question": "金刀比羅宮がある都道府県はどこでしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "金刀比羅宮は香川県琴平町にある神社で、長い石段の参道で知られます。"
+  },
+  {
+    "id": "q381",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "香川県",
+    "factKey": "kagawa-sanuki",
+    "question": "讃岐うどんはどの都道府県の名物でしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "讃岐うどんは香川県のうどんで、コシのある麺と出汁が特徴です。"
+  },
+  {
+    "id": "q382",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "香川県",
+    "factKey": "kagawa-ritsurin",
+    "question": "栗林公園がある都道府県はどこでしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "栗林公園は高松市にある大名庭園で、特別名勝に指定されています。"
+  },
+  {
+    "id": "q383",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "香川県",
+    "factKey": "kagawa-naoshima",
+    "question": "現代アートの島として知られる直島がある都道府県はどこでしょう？",
+    "choices": [
+      "香川県",
+      "岡山県",
+      "愛媛県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "直島は香川県に属する瀬戸内海の島で、美術館やアート作品で知られます。"
+  },
+  {
+    "id": "q384",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "香川県",
+    "factKey": "kagawa-shodoshima",
+    "question": "小豆島がある都道府県はどこでしょう？",
+    "choices": [
+      "香川県",
+      "岡山県",
+      "兵庫県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "小豆島は香川県に属する瀬戸内海の島で、オリーブや醤油でも知られます。"
+  },
+  {
+    "id": "q385",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "香川県",
+    "factKey": "kagawa-hone",
+    "question": "骨付鳥はどの都道府県の名物でしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "骨付鳥は、鶏のもも肉を骨付きのまま焼いた香川県の名物です。"
+  },
+  {
+    "id": "q386",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "香川県",
+    "factKey": "kagawa-shodoshima-somen",
+    "question": "小豆島そうめんの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "兵庫県"
+    ],
+    "answer": 0,
+    "explanation": "小豆島そうめんは香川県小豆島で作られる手延べそうめんです。"
+  },
+  {
+    "id": "q387",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "香川県",
+    "factKey": "kagawa-chichibugahama",
+    "question": "父母ヶ浜がある都道府県はどこでしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "父母ヶ浜は香川県三豊市にある海岸で、干潮時の水鏡の景観で知られます。"
+  },
+  {
+    "id": "q388",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "香川県",
+    "factKey": "kagawa-yashima",
+    "question": "屋島がある都道府県はどこでしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "岡山県"
+    ],
+    "answer": 0,
+    "explanation": "屋島は高松市にある台地状の山で、源平合戦の古戦場としても知られます。"
+  },
+  {
+    "id": "q389",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "香川県",
+    "factKey": "kagawa-anmochi",
+    "question": "あん餅雑煮はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "香川県",
+      "徳島県",
+      "愛媛県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "あん餅雑煮は、あんを包んだ餅を白味噌仕立ての汁に入れた香川県の雑煮です。"
+  },
+  {
+    "id": "q390",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-dogo",
+    "question": "道後温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "道後温泉は愛媛県松山市にある温泉地で、道後温泉本館で知られます。"
+  },
+  {
+    "id": "q391",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-matsuyama-castle",
+    "question": "松山城がある都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "松山城は愛媛県松山市にある城で、現存天守の一つです。"
+  },
+  {
+    "id": "q392",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-mikan",
+    "question": "愛媛みかんの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "愛媛県は温州みかんなどの産地で、愛媛みかんの名で知られます。"
+  },
+  {
+    "id": "q393",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-shimanami",
+    "question": "しまなみ海道の愛媛側の玄関口がある都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "しまなみ海道は広島県尾道市と愛媛県今治市を結ぶ道路で、島々を橋でつなぎます。"
+  },
+  {
+    "id": "q394",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-jakoten",
+    "question": "じゃこ天はどの都道府県の名物でしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "じゃこ天は、小魚のすり身を揚げた愛媛県の練り製品です。"
+  },
+  {
+    "id": "q395",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-taimeshi",
+    "question": "愛媛の鯛めしが郷土料理として知られる都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "鯛めしは愛媛県の郷土料理で、松山風は鯛の刺身をたれでご飯にのせ、宇和島風は鯛を煮汁で炊き込みます。"
+  },
+  {
+    "id": "q396",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-imabari",
+    "question": "今治タオルの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "今治タオルは愛媛県今治市のタオル製品です。"
+  },
+  {
+    "id": "q397",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-ishizuchi",
+    "question": "石鎚山がある都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "高知県",
+      "徳島県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "石鎚山は愛媛県にある山で、西日本最高峰です。"
+  },
+  {
+    "id": "q398",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-tobe",
+    "question": "砥部焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "砥部焼は愛媛県砥部町の陶磁器で、白磁に呉須の絵付けが特徴です。"
+  },
+  {
+    "id": "q399",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "愛媛県",
+    "factKey": "ehime-uchiko",
+    "question": "内子の町並みが残る都道府県はどこでしょう？",
+    "choices": [
+      "愛媛県",
+      "香川県",
+      "高知県",
+      "徳島県"
+    ],
+    "answer": 0,
+    "explanation": "内子は愛媛県の町で、木蝋で栄えた商家の町並みが残ります。"
+  },
+  {
+    "id": "q400",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "高知県",
+    "factKey": "kochi-katsurahama",
+    "question": "桂浜がある都道府県はどこでしょう？",
+    "choices": [
+      "高知県",
+      "徳島県",
+      "愛媛県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "桂浜は高知市にある海岸で、坂本龍馬の銅像でも知られます。"
+  },
+  {
+    "id": "q401",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "高知県",
+    "factKey": "kochi-castle",
+    "question": "高知城がある都道府県はどこでしょう？",
+    "choices": [
+      "高知県",
+      "徳島県",
+      "愛媛県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "高知城は高知市にある城で、現存天守と本丸御殿が残ります。"
+  },
+  {
+    "id": "q402",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "高知県",
+    "factKey": "kochi-katsuo",
+    "question": "かつおのたたきはどの都道府県の名物でしょう？",
+    "choices": [
+      "高知県",
+      "徳島県",
+      "愛媛県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "かつおのたたきは、カツオの表面をあぶった高知県の名物です。"
+  },
+  {
+    "id": "q403",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "高知県",
+    "factKey": "kochi-shimanto",
+    "question": "四万十川がある都道府県はどこでしょう？",
+    "choices": [
+      "高知県",
+      "愛媛県",
+      "徳島県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "四万十川は高知県西部を流れる川で、沈下橋の景観で知られます。"
+  },
+  {
+    "id": "q404",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "高知県",
+    "factKey": "kochi-yosakoi",
+    "question": "よさこい祭りが開催される都道府県はどこでしょう？",
+    "choices": [
+      "高知県",
+      "徳島県",
+      "愛媛県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "よさこい祭りは高知市で行われる夏祭りで、鳴子を持って踊ります。"
+  },
+  {
+    "id": "q405",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "高知県",
+    "factKey": "kochi-sawachi",
+    "question": "皿鉢料理はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "高知県",
+      "徳島県",
+      "愛媛県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "皿鉢料理は、大皿に刺身や寿司などを盛り合わせる高知県の郷土料理です。"
+  },
+  {
+    "id": "q406",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "高知県",
+    "factKey": "kochi-imokenpi",
+    "question": "芋けんぴはどの都道府県の銘菓として知られるでしょう？",
+    "choices": [
+      "高知県",
+      "徳島県",
+      "愛媛県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "芋けんぴは、細切りのサツマイモを揚げて砂糖などをからめた高知県の銘菓です。"
+  },
+  {
+    "id": "q407",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "高知県",
+    "factKey": "kochi-ashizuri",
+    "question": "足摺岬がある都道府県はどこでしょう？",
+    "choices": [
+      "高知県",
+      "愛媛県",
+      "徳島県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "足摺岬は高知県土佐清水市にある岬で、四国最南端に近い景勝地です。"
+  },
+  {
+    "id": "q408",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "高知県",
+    "factKey": "kochi-ryugado",
+    "question": "龍河洞がある都道府県はどこでしょう？",
+    "choices": [
+      "高知県",
+      "愛媛県",
+      "徳島県",
+      "香川県"
+    ],
+    "answer": 0,
+    "explanation": "龍河洞は高知県香美市にある鍾乳洞です。"
+  },
+  {
+    "id": "q409",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "高知県",
+    "factKey": "kochi-tosa-washi",
+    "question": "土佐和紙の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "高知県",
+      "愛媛県",
+      "徳島県",
+      "島根県"
+    ],
+    "answer": 0,
+    "explanation": "土佐和紙は高知県いの町などで漉かれてきた和紙です。"
+  },
+  {
+    "id": "q410",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-dazaifu",
+    "question": "太宰府天満宮がある都道府県はどこでしょう？",
+    "choices": [
+      "福岡県",
+      "佐賀県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "太宰府天満宮は福岡県太宰府市にある神社で、菅原道真を祀ります。"
+  },
+  {
+    "id": "q411",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-hakata-ramen",
+    "question": "博多ラーメンはどの都道府県の名物でしょう？",
+    "choices": [
+      "福岡県",
+      "佐賀県",
+      "熊本県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "博多ラーメンは福岡市博多を中心とする豚骨ラーメンです。"
+  },
+  {
+    "id": "q412",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-mentaiko",
+    "question": "辛子明太子が名物として知られる都市はどこでしょう？",
+    "choices": [
+      "福岡市",
+      "北九州市",
+      "久留米市",
+      "長崎市"
+    ],
+    "answer": 0,
+    "explanation": "辛子明太子は福岡の名物で、スケトウダラの卵を唐辛子などで漬けた食品です。"
+  },
+  {
+    "id": "q413",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-motsunabe",
+    "question": "もつ鍋が名物として知られる都市はどこでしょう？",
+    "choices": [
+      "福岡市",
+      "北九州市",
+      "久留米市",
+      "熊本市"
+    ],
+    "answer": 0,
+    "explanation": "もつ鍋は、牛の小腸などを野菜とともに煮込む福岡の名物鍋です。"
+  },
+  {
+    "id": "q414",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-mojiko",
+    "question": "門司港レトロがある都道府県はどこでしょう？",
+    "choices": [
+      "福岡県",
+      "山口県",
+      "佐賀県",
+      "大分県"
+    ],
+    "answer": 0,
+    "explanation": "門司港レトロは北九州市門司区にあり、明治から大正の港湾建築が残ります。"
+  },
+  {
+    "id": "q415",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-kushida",
+    "question": "櫛田神社がある都道府県はどこでしょう？",
+    "choices": [
+      "福岡県",
+      "佐賀県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "櫛田神社は福岡市博多区にある神社で、博多祇園山笠の舞台です。"
+  },
+  {
+    "id": "q416",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-mizutaki",
+    "question": "水炊きが郷土料理として知られる都市はどこでしょう？",
+    "choices": [
+      "福岡市",
+      "北九州市",
+      "久留米市",
+      "佐賀市"
+    ],
+    "answer": 0,
+    "explanation": "水炊きは、鶏肉を水から煮てポン酢などで食べる福岡の郷土料理です。"
+  },
+  {
+    "id": "q417",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-munakata",
+    "question": "世界文化遺産「神宿る島」宗像・沖ノ島と関連遺産群がある都道府県はどこでしょう？",
+    "choices": [
+      "福岡県",
+      "佐賀県",
+      "長崎県",
+      "山口県"
+    ],
+    "answer": 0,
+    "explanation": "宗像・沖ノ島と関連遺産群は福岡県にあり、2017年に世界文化遺産に登録されました。"
+  },
+  {
+    "id": "q418",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-hakata-ori",
+    "question": "博多織の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "福岡県",
+      "佐賀県",
+      "熊本県",
+      "大分県"
+    ],
+    "answer": 0,
+    "explanation": "博多織は福岡市博多の絹織物で、献上柄などで知られます。"
+  },
+  {
+    "id": "q419",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-hakata-ningyo",
+    "question": "博多人形の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "福岡県",
+      "佐賀県",
+      "長崎県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "博多人形は福岡市博多の伝統工芸で、素焼きの人形です。"
+  },
+  {
+    "id": "q420",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "福岡県",
+    "factKey": "fukuoka-yanagawa",
+    "question": "柳川の川下りがある都道府県はどこでしょう？",
+    "choices": [
+      "福岡県",
+      "佐賀県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "柳川は福岡県の都市で、掘割を舟で巡る川下りが知られます。"
+  },
+  {
+    "id": "q421",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "佐賀県",
+    "factKey": "saga-yoshinogari",
+    "question": "吉野ヶ里遺跡がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "福岡県",
+      "長崎県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "吉野ヶ里遺跡は佐賀県吉野ヶ里町と神埼市にまたがる弥生時代の環濠集落跡です。"
+  },
+  {
+    "id": "q422",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "佐賀県",
+    "factKey": "saga-arita",
+    "question": "有田焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "長崎県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "有田焼は佐賀県有田町の磁器で、日本の磁器発祥の地として知られます。"
+  },
+  {
+    "id": "q423",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "佐賀県",
+    "factKey": "saga-imari",
+    "question": "伊万里焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "長崎県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "伊万里焼は佐賀県伊万里市周辺の磁器で、江戸時代に伊万里港から積み出されました。"
+  },
+  {
+    "id": "q424",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "佐賀県",
+    "factKey": "saga-karatsu",
+    "question": "唐津焼の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "長崎県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "唐津焼は佐賀県唐津市周辺の陶磁器です。"
+  },
+  {
+    "id": "q425",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "佐賀県",
+    "factKey": "saga-yobuko",
+    "question": "呼子のイカが名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "長崎県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "呼子は佐賀県唐津市の港町で、活きイカの料理で知られます。"
+  },
+  {
+    "id": "q426",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "佐賀県",
+    "factKey": "saga-ureshino",
+    "question": "嬉野温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "長崎県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "嬉野温泉は佐賀県嬉野市にある温泉地です。"
+  },
+  {
+    "id": "q427",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "佐賀県",
+    "factKey": "saga-takeo",
+    "question": "武雄温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "長崎県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "武雄温泉は佐賀県武雄市にある温泉地で、楼門がシンボルです。"
+  },
+  {
+    "id": "q428",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "佐賀県",
+    "factKey": "saga-yutoku",
+    "question": "祐徳稲荷神社がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "福岡県",
+      "長崎県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "祐徳稲荷神社は佐賀県鹿島市にある神社で、朱塗りの社殿で知られます。"
+  },
+  {
+    "id": "q429",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "佐賀県",
+    "factKey": "saga-nijinomatsubara",
+    "question": "虹の松原がある都道府県はどこでしょう？",
+    "choices": [
+      "佐賀県",
+      "福岡県",
+      "長崎県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "虹の松原は佐賀県唐津市にある松原で、日本三大松原の一つに数えられます。"
+  },
+  {
+    "id": "q430",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "佐賀県",
+    "factKey": "saga-maruboro",
+    "question": "丸ぼうろはどの都道府県の銘菓でしょう？",
+    "choices": [
+      "佐賀県",
+      "長崎県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "丸ぼうろは、鶏卵と砂糖を使った丸い焼き菓子で、佐賀県の銘菓です。"
+  },
+  {
+    "id": "q431",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-glover",
+    "question": "グラバー園がある都道府県はどこでしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "グラバー園は長崎市にある庭園で、旧グラバー住宅などの洋館が残ります。"
+  },
+  {
+    "id": "q432",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-oura",
+    "question": "大浦天主堂がある都道府県はどこでしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "大浦天主堂は長崎市にある教会で、現存する日本最古のゴシック様式の教会堂です。"
+  },
+  {
+    "id": "q433",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-champon",
+    "question": "長崎ちゃんぽんはどの都道府県の名物でしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "長崎ちゃんぽんは、麺と野菜、魚介を同じ鍋で煮込んだ長崎の名物です。"
+  },
+  {
+    "id": "q434",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-castella",
+    "question": "長崎カステラはどの都道府県の銘菓でしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "カステラは南蛮菓子に由来する焼き菓子で、長崎の銘菓として定着しています。"
+  },
+  {
+    "id": "q435",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-dejima",
+    "question": "出島がある都道府県はどこでしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "出島は長崎市にあった扇形の人工島で、江戸時代のオランダ商館跡として復元されています。"
+  },
+  {
+    "id": "q436",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-gunkanjima",
+    "question": "軍艦島（端島）がある都道府県はどこでしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "軍艦島は長崎市にある端島の通称で、海底炭鉱の島として栄え、明治日本の産業革命遺産の構成資産です。"
+  },
+  {
+    "id": "q437",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-saraudon",
+    "question": "皿うどんはどの都道府県の名物でしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "皿うどんは、揚げ麺やパリパリの麺にあんをかけた長崎の名物です。"
+  },
+  {
+    "id": "q438",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-megane",
+    "question": "長崎市の中島川に架かる眼鏡橋がある都道府県はどこでしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "眼鏡橋は長崎市の中島川に架かる石橋で、水面に映る姿が眼鏡のように見えることから名が付きました。"
+  },
+  {
+    "id": "q439",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-goto",
+    "question": "五島列島がある都道府県はどこでしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "鹿児島県"
+    ],
+    "answer": 0,
+    "explanation": "五島列島は長崎県西方の島々で、潜伏キリシタン関連の教会群でも知られます。"
+  },
+  {
+    "id": "q440",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "長崎県",
+    "factKey": "nagasaki-unzen",
+    "question": "雲仙温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "熊本県",
+      "大分県"
+    ],
+    "answer": 0,
+    "explanation": "雲仙温泉は長崎県雲仙市にある温泉地で、雲仙岳の山中にあります。"
+  },
+  {
+    "id": "q441",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "長崎県",
+    "factKey": "sasebo-burger",
+    "question": "佐世保バーガーはどの都道府県の名物でしょう？",
+    "choices": [
+      "長崎県",
+      "佐賀県",
+      "福岡県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "佐世保バーガーは長崎県佐世保市のご当地バーガーです。"
+  },
+  {
+    "id": "q442",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-castle",
+    "question": "熊本城がある都道府県はどこでしょう？",
+    "choices": [
+      "熊本県",
+      "福岡県",
+      "大分県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "熊本城は熊本市にある城で、加藤清正が築いた城として知られます。"
+  },
+  {
+    "id": "q443",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-aso",
+    "question": "阿蘇山がある都道府県はどこでしょう？",
+    "choices": [
+      "熊本県",
+      "大分県",
+      "宮崎県",
+      "鹿児島県"
+    ],
+    "answer": 0,
+    "explanation": "阿蘇山は熊本県にある火山で、世界有数の規模のカルデラで知られます。"
+  },
+  {
+    "id": "q444",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-basashi",
+    "question": "熊本の馬刺しが郷土料理として知られる都道府県はどこでしょう？",
+    "choices": [
+      "熊本県",
+      "宮崎県",
+      "鹿児島県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "馬刺しは熊本県の郷土料理として広く知られ、赤身の馬肉を刺身で食べます。"
+  },
+  {
+    "id": "q445",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-kurokawa",
+    "question": "黒川温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "熊本県",
+      "大分県",
+      "宮崎県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "黒川温泉は熊本県南小国町にある温泉郷です。"
+  },
+  {
+    "id": "q446",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-suizenji",
+    "question": "水前寺成趣園がある都道府県はどこでしょう？",
+    "choices": [
+      "熊本県",
+      "福岡県",
+      "大分県",
+      "佐賀県"
+    ],
+    "answer": 0,
+    "explanation": "水前寺成趣園は熊本市にある回遊式庭園で、東海道五十三次を模した景観で知られます。"
+  },
+  {
+    "id": "q447",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-ikinari",
+    "question": "いきなり団子はどの都道府県の郷土菓子でしょう？",
+    "choices": [
+      "熊本県",
+      "福岡県",
+      "鹿児島県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "いきなり団子は、サツマイモとあんを皮で包んで蒸した熊本県の郷土菓子です。"
+  },
+  {
+    "id": "q448",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-karashi-renkon",
+    "question": "辛子蓮根はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "熊本県",
+      "福岡県",
+      "大分県",
+      "佐賀県"
+    ],
+    "answer": 0,
+    "explanation": "辛子蓮根は、蓮根の穴に辛子味噌を詰めて揚げる熊本県の郷土料理です。"
+  },
+  {
+    "id": "q449",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-tsujun",
+    "question": "通潤橋がある都道府県はどこでしょう？",
+    "choices": [
+      "熊本県",
+      "大分県",
+      "宮崎県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "通潤橋は熊本県山都町にある石造の水路橋で、放水の景観でも知られます。"
+  },
+  {
+    "id": "q450",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-amakusa",
+    "question": "天草市がある都道府県はどこでしょう？",
+    "choices": [
+      "熊本県",
+      "長崎県",
+      "鹿児島県",
+      "福岡県"
+    ],
+    "answer": 0,
+    "explanation": "天草市は熊本県の天草諸島にあり、潜伏キリシタン関連の史跡でも知られます。"
+  },
+  {
+    "id": "q451",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "熊本県",
+    "factKey": "kumamoto-taipien",
+    "question": "太平燕はどの都道府県の名物でしょう？",
+    "choices": [
+      "熊本県",
+      "福岡県",
+      "長崎県",
+      "鹿児島県"
+    ],
+    "answer": 0,
+    "explanation": "太平燕は、春雨に野菜や魚介のスープを合わせた熊本の名物です。"
+  },
+  {
+    "id": "q452",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "大分県",
+    "factKey": "oita-beppu",
+    "question": "別府温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "熊本県",
+      "福岡県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "別府温泉は大分県別府市にある温泉地で、地獄めぐりでも知られます。"
+  },
+  {
+    "id": "q453",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "大分県",
+    "factKey": "oita-yufuin",
+    "question": "由布院温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "熊本県",
+      "福岡県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "由布院温泉は大分県由布市にある温泉地で、由布岳を望む盆地にあります。"
+  },
+  {
+    "id": "q454",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "大分県",
+    "factKey": "oita-kokonoe",
+    "question": "九重夢大吊橋がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "熊本県",
+      "福岡県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "九重夢大吊橋は大分県九重町にある歩行者用の吊橋で、震動の滝を望めます。"
+  },
+  {
+    "id": "q455",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "大分県",
+    "factKey": "oita-takasakiyama",
+    "question": "高崎山自然動物園がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "福岡県",
+      "宮崎県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "高崎山自然動物園は大分県大分市にあり、野生のニホンザルの群れで知られます。"
+  },
+  {
+    "id": "q456",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "大分県",
+    "factKey": "oita-usa",
+    "question": "宇佐神宮がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "福岡県",
+      "熊本県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "宇佐神宮は大分県宇佐市にある神社で、全国の八幡宮の総本宮です。"
+  },
+  {
+    "id": "q457",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "大分県",
+    "factKey": "oita-toriten",
+    "question": "とり天はどの都道府県の名物でしょう？",
+    "choices": [
+      "大分県",
+      "福岡県",
+      "宮崎県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "とり天は、鶏肉に衣をつけて揚げた大分県の名物です。"
+  },
+  {
+    "id": "q458",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "大分県",
+    "factKey": "oita-sekiaji",
+    "question": "関あじ・関さばの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "宮崎県",
+      "福岡県",
+      "愛媛県"
+    ],
+    "answer": 0,
+    "explanation": "関あじ・関さばは大分県の豊後水道で一本釣りされるブランド魚です。"
+  },
+  {
+    "id": "q459",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "大分県",
+    "factKey": "oita-usuki",
+    "question": "臼杵石仏がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "熊本県",
+      "福岡県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "臼杵石仏は大分県臼杵市にある磨崖仏の総称で、国宝に指定されています。"
+  },
+  {
+    "id": "q460",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "大分県",
+    "factKey": "oita-yabakei",
+    "question": "耶馬溪がある都道府県はどこでしょう？",
+    "choices": [
+      "大分県",
+      "福岡県",
+      "熊本県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "耶馬溪は大分県中津市周辺の渓谷で、奇岩と紅葉の景勝地です。"
+  },
+  {
+    "id": "q461",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "大分県",
+    "factKey": "oita-dango-jiru",
+    "question": "だんご汁はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "大分県",
+      "福岡県",
+      "熊本県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "だんご汁は、平たいだんごを野菜とともに味噌仕立てで煮た大分県の郷土料理です。"
+  },
+  {
+    "id": "q462",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-takachiho",
+    "question": "高千穂峡がある都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "熊本県",
+      "大分県",
+      "鹿児島県"
+    ],
+    "answer": 0,
+    "explanation": "高千穂峡は宮崎県高千穂町にある峡谷で、柱状節理の岩壁と真名井の滝で知られます。"
+  },
+  {
+    "id": "q463",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-aoshima",
+    "question": "鬼の洗濯板で知られる宮崎の青島がある都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "青島は宮崎市にある島で、鬼の洗濯板と呼ばれる波状岩に囲まれています。"
+  },
+  {
+    "id": "q464",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-chicken-nanban",
+    "question": "チキン南蛮はどの都道府県の名物でしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "チキン南蛮は、揚げた鶏肉に甘酢とタルタルソースをかけた宮崎県の名物です。"
+  },
+  {
+    "id": "q465",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-udo",
+    "question": "鵜戸神宮がある都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "鵜戸神宮は宮崎県日南市の海岸の洞窟内にある神社です。"
+  },
+  {
+    "id": "q466",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-nichinan",
+    "question": "日南海岸がある都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "日南海岸は宮崎県南部の海岸で、サボテン公園や奇岩の景観で知られます。"
+  },
+  {
+    "id": "q467",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-hiyajiru",
+    "question": "冷や汁はどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "冷や汁は、焼いた味噌と魚の身を冷たい汁でのばし、ご飯にかける宮崎県の郷土料理です。"
+  },
+  {
+    "id": "q468",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-beef",
+    "question": "宮崎牛の主な産地がある都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "熊本県",
+      "大分県"
+    ],
+    "answer": 0,
+    "explanation": "宮崎牛は宮崎県で肥育される黒毛和牛の銘柄です。"
+  },
+  {
+    "id": "q469",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-obi",
+    "question": "飫肥の城下町が残る都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "飫肥は宮崎県日南市にある城下町で、武家屋敷や石垣の町並みが残ります。"
+  },
+  {
+    "id": "q470",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-saitobaru",
+    "question": "西都原古墳群がある都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "西都原古墳群は宮崎県西都市にある古墳群で、特別史跡に指定されています。"
+  },
+  {
+    "id": "q471",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "宮崎県",
+    "factKey": "miyazaki-hyuganatsu",
+    "question": "日向夏の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "宮崎県",
+      "鹿児島県",
+      "大分県",
+      "高知県"
+    ],
+    "answer": 0,
+    "explanation": "日向夏は宮崎県の特産柑橘で、白いわたごと食べられるのが特徴です。"
+  },
+  {
+    "id": "q472",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-sakurajima",
+    "question": "桜島がある都道府県はどこでしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "桜島は鹿児島湾にある活火山で、鹿児島市のシンボルです。"
+  },
+  {
+    "id": "q473",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-yakushima",
+    "question": "世界自然遺産「屋久島」がある都道府県はどこでしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "沖縄県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "屋久島は鹿児島県に属する島で、1993年に世界自然遺産に登録されました。"
+  },
+  {
+    "id": "q474",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-kurobuta",
+    "question": "黒豚料理が名物として知られる都道府県はどこでしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "沖縄県"
+    ],
+    "answer": 0,
+    "explanation": "黒豚は鹿児島県のバークシャー種の豚で、しゃぶしゃぶやとんかつで親しまれます。"
+  },
+  {
+    "id": "q475",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-shirokuma",
+    "question": "白くまはどの都道府県の氷菓でしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "沖縄県",
+      "熊本県"
+    ],
+    "answer": 0,
+    "explanation": "白くまは、かき氷に練乳とフルーツをのせた鹿児島の氷菓です。"
+  },
+  {
+    "id": "q476",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-senganen",
+    "question": "仙巌園がある都道府県はどこでしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "仙巌園は鹿児島市にある島津家の別邸庭園で、桜島を借景とします。"
+  },
+  {
+    "id": "q477",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-ibusuki",
+    "question": "指宿温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "沖縄県"
+    ],
+    "answer": 0,
+    "explanation": "指宿温泉は鹿児島県指宿市にある温泉地で、砂むし温泉で知られます。"
+  },
+  {
+    "id": "q478",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-satsumaage",
+    "question": "さつま揚げはどの都道府県の名物でしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "沖縄県"
+    ],
+    "answer": 0,
+    "explanation": "さつま揚げは魚のすり身を揚げた鹿児島県の練り製品です。"
+  },
+  {
+    "id": "q479",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-kaimon",
+    "question": "開聞岳がある都道府県はどこでしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "沖縄県"
+    ],
+    "answer": 0,
+    "explanation": "開聞岳は鹿児島県指宿市にある円錐形の火山で、薩摩富士とも呼ばれます。"
+  },
+  {
+    "id": "q480",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-chiran",
+    "question": "知覧の武家屋敷庭園がある都道府県はどこでしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "佐賀県"
+    ],
+    "answer": 0,
+    "explanation": "知覧は鹿児島県南九州市にあり、石垣と生垣の武家屋敷庭園が残ります。"
+  },
+  {
+    "id": "q481",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-karukan",
+    "question": "かるかんはどの都道府県の銘菓でしょう？",
+    "choices": [
+      "鹿児島県",
+      "宮崎県",
+      "熊本県",
+      "沖縄県"
+    ],
+    "answer": 0,
+    "explanation": "かるかんは、山芋と米粉、砂糖で作る鹿児島の蒸し菓子です。"
+  },
+  {
+    "id": "q482",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "鹿児島県",
+    "factKey": "kagoshima-keihan",
+    "question": "鶏飯はどの地域の郷土料理でしょう？",
+    "choices": [
+      "奄美大島",
+      "屋久島",
+      "種子島",
+      "徳之島"
+    ],
+    "answer": 0,
+    "explanation": "鶏飯は奄美大島の郷土料理で、ご飯に鶏肉や錦糸卵をのせ、鶏ガラスープをかけます。"
+  },
+  {
+    "id": "q483",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-shuri",
+    "question": "首里城がある都道府県はどこでしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "首里城は沖縄県那覇市にある琉球王国の王城で、世界文化遺産の構成資産です。"
+  },
+  {
+    "id": "q484",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-churaumi",
+    "question": "沖縄美ら海水族館がある都道府県はどこでしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "沖縄美ら海水族館は沖縄県本部町にある水族館で、巨大水槽で知られます。"
+  },
+  {
+    "id": "q485",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-soba",
+    "question": "沖縄そばはどの都道府県の名物でしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "沖縄そばは、小麦粉の麺に豚骨などのスープを合わせた沖縄県の麺料理です。"
+  },
+  {
+    "id": "q486",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-goya",
+    "question": "ゴーヤチャンプルーはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "ゴーヤチャンプルーは、ゴーヤと豆腐、卵などを炒めた沖縄県の郷土料理です。"
+  },
+  {
+    "id": "q487",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-kokusai",
+    "question": "国際通りがある都市はどこでしょう？",
+    "choices": [
+      "那覇市",
+      "石垣市",
+      "名護市",
+      "沖縄市"
+    ],
+    "answer": 0,
+    "explanation": "国際通りは那覇市の中心商店街です。"
+  },
+  {
+    "id": "q488",
+    "difficulty": "normal",
+    "category": "名所",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-manza",
+    "question": "万座毛がある都道府県はどこでしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "万座毛は沖縄県恩納村にある断崖の景勝地で、象の鼻のような岩で知られます。"
+  },
+  {
+    "id": "q489",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-rafute",
+    "question": "ラフテーはどの都道府県の郷土料理でしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "宮崎県"
+    ],
+    "answer": 0,
+    "explanation": "ラフテーは、豚の三枚肉を泡盛や醤油、黒糖などで煮込んだ沖縄県の郷土料理です。"
+  },
+  {
+    "id": "q490",
+    "difficulty": "normal",
+    "category": "名物",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-chinsuko",
+    "question": "ちんすこうはどの都道府県の銘菓でしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "ちんすこうは、小麦粉とラード、砂糖で作る沖縄県の焼き菓子です。"
+  },
+  {
+    "id": "q491",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-sefa",
+    "question": "斎場御嶽がある都道府県はどこでしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "斎場御嶽は沖縄県南城市にある琉球王国時代の聖地で、世界遺産の構成資産です。"
+  },
+  {
+    "id": "q492",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-taketomi",
+    "question": "竹富島がある都道府県はどこでしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "竹富島は沖縄県八重山諸島の島で、赤瓦とサンゴの石垣の集落が残ります。"
+  },
+  {
+    "id": "q493",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "沖縄県",
+    "factKey": "okinawa-ryukyu-glass",
+    "question": "琉球ガラスの産地がある都道府県はどこでしょう？",
+    "choices": [
+      "沖縄県",
+      "鹿児島県",
+      "福岡県",
+      "長崎県"
+    ],
+    "answer": 0,
+    "explanation": "琉球ガラスは沖縄県のガラス工芸で、気泡を含んだ色ガラスの器などが作られます。"
+  },
+  {
+    "id": "q494",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-asahiyama",
+    "question": "旭山動物園がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "秋田県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "旭山動物園は北海道旭川市にある動物園で、動物の行動を見せる展示で知られます。"
+  },
+  {
+    "id": "q495",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-hakodate-asaichi",
+    "question": "函館朝市がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "宮城県",
+      "新潟県"
+    ],
+    "answer": 0,
+    "explanation": "函館朝市は北海道函館市にある市場で、海産物の店が並びます。"
+  },
+  {
+    "id": "q496",
+    "difficulty": "easy",
+    "category": "名物",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-sapporo-miso",
+    "question": "札幌味噌ラーメンはどの都道府県の名物でしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "岩手県",
+      "宮城県"
+    ],
+    "answer": 0,
+    "explanation": "札幌味噌ラーメンは、味噌仕立てのスープが特徴の北海道札幌のラーメンです。"
+  },
+  {
+    "id": "q497",
+    "difficulty": "easy",
+    "category": "名所",
+    "prefecture": "京都府",
+    "factKey": "kyoto-yasaka",
+    "question": "八坂神社がある都道府県はどこでしょう？",
+    "choices": [
+      "京都府",
+      "奈良県",
+      "大阪府",
+      "滋賀県"
+    ],
+    "answer": 0,
+    "explanation": "八坂神社は京都市東山区にある神社で、祇園祭の舞台です。"
+  },
+  {
+    "id": "q498",
+    "difficulty": "hard",
+    "category": "名所",
+    "prefecture": "北海道",
+    "factKey": "hokkaido-noboribetsu",
+    "question": "登別温泉がある都道府県はどこでしょう？",
+    "choices": [
+      "北海道",
+      "青森県",
+      "秋田県",
+      "岩手県"
+    ],
+    "answer": 0,
+    "explanation": "登別温泉は北海道登別市にある温泉地で、地獄谷の噴気孔で知られます。"
+  },
+  {
+    "id": "q499",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "福島県",
+    "factKey": "fukushima-aizu-nuri",
+    "question": "会津漆器の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "福島県",
+      "山形県",
+      "新潟県",
+      "石川県"
+    ],
+    "answer": 0,
+    "explanation": "会津漆器は福島県会津地方の伝統工芸で、木地に漆を塗った椀や重箱などが作られます。"
+  },
+  {
+    "id": "q500",
+    "difficulty": "hard",
+    "category": "名物",
+    "prefecture": "山形県",
+    "factKey": "yamagata-imono-cast",
+    "question": "山形鋳物の産地がある都道府県はどこでしょう？",
+    "choices": [
+      "山形県",
+      "岩手県",
+      "新潟県",
+      "富山県"
+    ],
+    "answer": 0,
+    "explanation": "山形鋳物は山形県山形市周辺の伝統工芸で、鉄瓶や茶釜などが作られてきました。"
+  }
+]
