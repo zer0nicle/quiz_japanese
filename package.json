@@ -1,0 +1,11 @@
+{
+  "name": "quiz-japanese",
+  "version": "1.0.0",
+  "private": true,
+  "description": "日本の名物・名所クイズ（静的サイト / GitHub Pages）",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/validate-questions.test.js tests/game-logic.test.js",
+    "serve": "python3 -m http.server 8080"
+  }
+}
