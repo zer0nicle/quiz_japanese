@@ -100,6 +100,7 @@ function renderStart() {
       <h2 class="section-title">このゲームについて</h2>
       <p class="history-note">全500問。やさしい167問、ふつう167問、むずかしい166問です。成績はこの端末のブラウザに保存されます。</p>
     </section>
+    <p class="copyright">©2026 Zeronicle</p>
   `;
 
   app.querySelectorAll("[data-difficulty]").forEach((button) => {
